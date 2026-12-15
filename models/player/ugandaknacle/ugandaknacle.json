@@ -4,6 +4,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 240,
+							"texid": 0
+						}, 
+						{
+							"polys": 140,
+							"texid": 1
+						}
+					],
 					"name": "ugandan_knuckles_Tyfel'ki)))",
 					"polys": 380,
 					"verts": 198
@@ -14,6 +24,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 120,
+							"texid": 2
+						}, 
+						{
+							"polys": 120,
+							"texid": 3
+						}
+					],
 					"name": "ugandan_knuckles_glaza",
 					"polys": 240,
 					"verts": 124
@@ -24,6 +44,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3491,
+							"texid": 1
+						}
+					],
 					"name": "ugandan_knuckles_telo",
 					"polys": 3491,
 					"verts": 1866
@@ -34,6 +60,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1645,
+							"texid": 1
+						}
+					],
 					"name": "ugandan_knuckles_ry4ki",
 					"polys": 1645,
 					"verts": 838
@@ -44,6 +76,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 980,
+							"texid": 1
+						}
+					],
 					"name": "ugandan_knuckles_telo2",
 					"polys": 980,
 					"verts": 515
@@ -54,6 +92,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1788,
+							"texid": 1
+						}
+					],
 					"name": "ugandan_knuckles_golova",
 					"polys": 1788,
 					"verts": 948

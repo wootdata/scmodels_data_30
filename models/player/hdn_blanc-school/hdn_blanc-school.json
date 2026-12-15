@@ -4,6 +4,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1012,
+							"texid": 0
+						}, 
+						{
+							"polys": 122,
+							"texid": 1
+						}, 
+						{
+							"polys": 122,
+							"texid": 2
+						}, 
+						{
+							"polys": 436,
+							"texid": 3
+						}, 
+						{
+							"polys": 412,
+							"texid": 4
+						}, 
+						{
+							"polys": 290,
+							"texid": 5
+						}, 
+						{
+							"polys": 580,
+							"texid": 6
+						}, 
+						{
+							"polys": 412,
+							"texid": 7
+						}
+					],
 					"name": "head-blanc-school",
 					"polys": 3386,
 					"verts": 1757
@@ -14,6 +48,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3502,
+							"texid": 8
+						}
+					],
 					"name": "body-blanc-school",
 					"polys": 3502,
 					"verts": 1806
@@ -24,6 +64,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1507,
+							"texid": 8
+						}
+					],
 					"name": "body1-blanc-school",
 					"polys": 1507,
 					"verts": 574
@@ -34,6 +80,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2224,
+							"texid": 8
+						}
+					],
 					"name": "body2-blanc-school",
 					"polys": 2224,
 					"verts": 1126
@@ -44,6 +96,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3191,
+							"texid": 9
+						}, 
+						{
+							"polys": 1,
+							"texid": 10
+						}
+					],
 					"name": "Hair-blanc-school",
 					"polys": 3192,
 					"verts": 1615
@@ -54,6 +116,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1452,
+							"texid": 11
+						}
+					],
 					"name": "acce-blanc-school",
 					"polys": 1452,
 					"verts": 758
@@ -64,6 +132,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2769,
+							"texid": 8
+						}
+					],
 					"name": "body3-blanc-school",
 					"polys": 2769,
 					"verts": 1580

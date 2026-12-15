@@ -20,6 +20,64 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 126,
+							"texid": 0
+						}, 
+						{
+							"polys": 116,
+							"texid": 1
+						}, 
+						{
+							"polys": 22,
+							"texid": 2
+						}, 
+						{
+							"polys": 12,
+							"texid": 3
+						}, 
+						{
+							"polys": 27,
+							"texid": 4
+						}, 
+						{
+							"polys": 23,
+							"texid": 5
+						}, 
+						{
+							"polys": 8,
+							"texid": 6
+						}, 
+						{
+							"polys": 65,
+							"texid": 7
+						}, 
+						{
+							"polys": 110,
+							"texid": 8
+						}, 
+						{
+							"polys": 10,
+							"texid": 9
+						}, 
+						{
+							"polys": 29,
+							"texid": 10
+						}, 
+						{
+							"polys": 209,
+							"texid": 11
+						}, 
+						{
+							"polys": 128,
+							"texid": 12
+						}, 
+						{
+							"polys": 74,
+							"texid": 13
+						}
+					],
 					"name": "template_arab",
 					"polys": 959,
 					"verts": 525
@@ -30,11 +88,70 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 126,
+							"texid": 0
+						}, 
+						{
+							"polys": 116,
+							"texid": 1
+						}, 
+						{
+							"polys": 22,
+							"texid": 2
+						}, 
+						{
+							"polys": 12,
+							"texid": 3
+						}, 
+						{
+							"polys": 27,
+							"texid": 4
+						}, 
+						{
+							"polys": 23,
+							"texid": 5
+						}, 
+						{
+							"polys": 8,
+							"texid": 6
+						}, 
+						{
+							"polys": 65,
+							"texid": 7
+						}, 
+						{
+							"polys": 110,
+							"texid": 8
+						}, 
+						{
+							"polys": 10,
+							"texid": 9
+						}, 
+						{
+							"polys": 29,
+							"texid": 10
+						}, 
+						{
+							"polys": 209,
+							"texid": 11
+						}, 
+						{
+							"polys": 128,
+							"texid": 12
+						}, 
+						{
+							"polys": 74,
+							"texid": 13
+						}
+					],
 					"name": "template_arab_bomb",
 					"polys": 959,
 					"verts": 525

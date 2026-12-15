@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 459,
+							"texid": 0
+						}
+					],
 					"name": "TEISEL_BODY",
 					"polys": 459,
 					"verts": 283

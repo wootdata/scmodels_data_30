@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 526,
+							"texid": 0
+						}
+					],
 					"name": "tf1_Whole_test1",
 					"polys": 526,
 					"verts": 275

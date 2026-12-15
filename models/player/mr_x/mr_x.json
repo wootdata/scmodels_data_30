@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1482,
+							"texid": 0
+						}
+					],
 					"name": "mr-x",
 					"polys": 1482,
 					"verts": 820

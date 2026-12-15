@@ -20,6 +20,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 484,
+							"texid": 0
+						}, 
+						{
+							"polys": 46,
+							"texid": 1
+						}, 
+						{
+							"polys": 143,
+							"texid": 2
+						}, 
+						{
+							"polys": 986,
+							"texid": 3
+						}, 
+						{
+							"polys": 488,
+							"texid": 4
+						}, 
+						{
+							"polys": 324,
+							"texid": 5
+						}, 
+						{
+							"polys": 329,
+							"texid": 6
+						}
+					],
 					"name": "HEV_female_torso_reference",
 					"polys": 2800,
 					"verts": 1437
@@ -30,6 +60,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 454,
+							"texid": 0
+						}, 
+						{
+							"polys": 800,
+							"texid": 1
+						}, 
+						{
+							"polys": 22,
+							"texid": 2
+						}
+					],
 					"name": "HEV_female_legs_reference",
 					"polys": 1276,
 					"verts": 651
@@ -40,6 +84,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 613,
+							"texid": 7
+						}, 
+						{
+							"polys": 84,
+							"texid": 8
+						}
+					],
 					"name": "hev_head_anime",
 					"polys": 697,
 					"verts": 379

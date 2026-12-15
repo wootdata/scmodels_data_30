@@ -25,6 +25,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 380,
+							"texid": 0
+						}, 
+						{
+							"polys": 731,
+							"texid": 1
+						}, 
+						{
+							"polys": 80,
+							"texid": 2
+						}, 
+						{
+							"polys": 584,
+							"texid": 3
+						}, 
+						{
+							"polys": 370,
+							"texid": 4
+						}, 
+						{
+							"polys": 144,
+							"texid": 5
+						}, 
+						{
+							"polys": 180,
+							"texid": 6
+						}, 
+						{
+							"polys": 2,
+							"texid": 7
+						}, 
+						{
+							"polys": 157,
+							"texid": 8
+						}
+					],
 					"name": "SC_male_torso_ref",
 					"polys": 2628,
 					"verts": 1186
@@ -35,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3638,
+							"texid": 9
+						}
+					],
 					"name": "head",
 					"polys": 3638,
 					"verts": 1918
@@ -45,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1923,
+							"texid": 10
+						}
+					],
 					"name": "hair1",
 					"polys": 1923,
 					"verts": 960
@@ -55,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2288,
+							"texid": 10
+						}
+					],
 					"name": "hair2",
 					"polys": 2288,
 					"verts": 1168
@@ -65,6 +121,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3086,
+							"texid": 10
+						}
+					],
 					"name": "hair3",
 					"polys": 3086,
 					"verts": 1562
@@ -75,6 +137,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1292,
+							"texid": 11
+						}
+					],
 					"name": "headset",
 					"polys": 1292,
 					"verts": 673
@@ -85,6 +153,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 800,
+							"texid": 12
+						}, 
+						{
+							"polys": 22,
+							"texid": 8
+						}, 
+						{
+							"polys": 636,
+							"texid": 3
+						}, 
+						{
+							"polys": 338,
+							"texid": 1
+						}, 
+						{
+							"polys": 36,
+							"texid": 5
+						}
+					],
 					"name": "HEV_male_legs_reference",
 					"polys": 1832,
 					"verts": 933

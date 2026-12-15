@@ -4,6 +4,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3625,
+							"texid": 0
+						}
+					],
 					"name": "hair",
 					"polys": 3625,
 					"verts": 1843
@@ -14,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1074,
+							"texid": 1
+						}
+					],
 					"name": "face",
 					"polys": 1074,
 					"verts": 555
@@ -24,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3957,
+							"texid": 2
+						}
+					],
 					"name": "body",
 					"polys": 3957,
 					"verts": 2041
@@ -34,6 +52,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2227,
+							"texid": 2
+						}
+					],
 					"name": "acce",
 					"polys": 2227,
 					"verts": 1226
@@ -44,6 +68,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3036,
+							"texid": 2
+						}
+					],
 					"name": "body2",
 					"polys": 3036,
 					"verts": 1543
@@ -54,6 +84,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 304,
+							"texid": 2
+						}
+					],
 					"name": "pantsu",
 					"polys": 304,
 					"verts": 176
@@ -64,6 +100,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 988,
+							"texid": 2
+						}
+					],
 					"name": "skirt",
 					"polys": 988,
 					"verts": 609

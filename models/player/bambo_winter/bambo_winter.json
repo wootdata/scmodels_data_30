@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1996,
+							"texid": 0
+						}
+					],
 					"name": "Bambo_Goldsrc",
 					"polys": 1996,
 					"verts": 1030

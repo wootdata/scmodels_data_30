@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 228,
+							"texid": 0
+						}
+					],
 					"name": "sniper_legs",
 					"polys": 228,
 					"verts": 119
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 598,
+							"texid": 0
+						}
+					],
 					"name": "sniper_torso",
 					"polys": 598,
 					"verts": 318

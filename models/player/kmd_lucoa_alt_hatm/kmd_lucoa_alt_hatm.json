@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1820,
+							"texid": 0
+						}, 
+						{
+							"polys": 46,
+							"texid": 1
+						}, 
+						{
+							"polys": 130,
+							"texid": 2
+						}, 
+						{
+							"polys": 46,
+							"texid": 3
+						}, 
+						{
+							"polys": 16,
+							"texid": 4
+						}, 
+						{
+							"polys": 26,
+							"texid": 5
+						}
+					],
 					"name": "head_nohat",
 					"polys": 2084,
 					"verts": 1378
@@ -35,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1428,
+							"texid": 6
+						}
+					],
 					"name": "spine2",
 					"polys": 1428,
 					"verts": 797
@@ -45,6 +77,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 910,
+							"texid": 7
+						}, 
+						{
+							"polys": 974,
+							"texid": 0
+						}
+					],
 					"name": "coom",
 					"polys": 1884,
 					"verts": 1001
@@ -55,6 +97,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 934,
+							"texid": 0
+						}
+					],
 					"name": "boobs",
 					"polys": 934,
 					"verts": 582
@@ -65,6 +113,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3471,
+							"texid": 8
+						}
+					],
 					"name": "hair1",
 					"polys": 3471,
 					"verts": 1939
@@ -75,6 +129,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2653,
+							"texid": 8
+						}
+					],
 					"name": "hair2",
 					"polys": 2653,
 					"verts": 1530
@@ -85,6 +145,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1389,
+							"texid": 6
+						}
+					],
 					"name": "legs",
 					"polys": 1389,
 					"verts": 744
@@ -95,6 +161,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2948,
+							"texid": 0
+						}
+					],
 					"name": "arms",
 					"polys": 2948,
 					"verts": 1658
@@ -105,6 +177,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2007,
+							"texid": 6
+						}
+					],
 					"name": "shoes",
 					"polys": 2007,
 					"verts": 1299

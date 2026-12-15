@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 332,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Fox_Head",
 					"polys": 332,
 					"verts": 175
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1816,
+							"texid": 1
+						}
+					],
 					"name": "S_Face1",
 					"polys": 1816,
 					"verts": 959
@@ -45,6 +57,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 352,
+							"texid": 2
+						}, 
+						{
+							"polys": 352,
+							"texid": 3
+						}, 
+						{
+							"polys": 704,
+							"texid": 4
+						}, 
+						{
+							"polys": 56,
+							"texid": 5
+						}, 
+						{
+							"polys": 240,
+							"texid": 6
+						}, 
+						{
+							"polys": 284,
+							"texid": 7
+						}
+					],
 					"name": "S_Face2",
 					"polys": 1988,
 					"verts": 1204
@@ -55,6 +93,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1816,
+							"texid": 8
+						}
+					],
 					"name": "S_Face_Toon",
 					"polys": 1816,
 					"verts": 959
@@ -65,6 +109,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1440,
+							"texid": 9
+						}
+					],
 					"name": "CM3D2_Fox_HairB",
 					"polys": 1440,
 					"verts": 749
@@ -75,6 +125,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3453,
+							"texid": 10
+						}
+					],
 					"name": "CM3D2_Fox_HairF",
 					"polys": 3453,
 					"verts": 1892
@@ -85,6 +141,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2600,
+							"texid": 10
+						}
+					],
 					"name": "CM3D2_Fox_HairFL",
 					"polys": 2600,
 					"verts": 1380
@@ -95,6 +157,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2355,
+							"texid": 10
+						}
+					],
 					"name": "CM3D2_Fox_HairFR",
 					"polys": 2355,
 					"verts": 1252
@@ -105,6 +173,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3138,
+							"texid": 11
+						}
+					],
 					"name": "CM3D2_Fox_HairTL",
 					"polys": 3138,
 					"verts": 1603
@@ -115,6 +189,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3138,
+							"texid": 11
+						}
+					],
 					"name": "CM3D2_Fox_HairTR",
 					"polys": 3138,
 					"verts": 1603
@@ -125,6 +205,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 596,
+							"texid": 12
+						}
+					],
 					"name": "S_Horn",
 					"polys": 596,
 					"verts": 302
@@ -135,6 +221,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1789,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Fox_Arm",
 					"polys": 1789,
 					"verts": 941
@@ -145,6 +237,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2513,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Fox_LHand",
 					"polys": 2513,
 					"verts": 1263
@@ -155,6 +253,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2513,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Fox_RHand",
 					"polys": 2513,
 					"verts": 1263
@@ -165,6 +269,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1410,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Fox_Boobs",
 					"polys": 1410,
 					"verts": 727
@@ -175,6 +285,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 557,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Fox_Body3",
 					"polys": 557,
 					"verts": 332
@@ -185,6 +301,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 384,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Fox_Body2",
 					"polys": 384,
 					"verts": 228
@@ -195,6 +317,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 482,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Fox_Body1",
 					"polys": 482,
 					"verts": 281
@@ -205,6 +333,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1810,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Fox_Body0",
 					"polys": 1810,
 					"verts": 991
@@ -215,6 +349,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1594,
+							"texid": 13
+						}
+					],
 					"name": "S_WingL",
 					"polys": 1594,
 					"verts": 799
@@ -225,6 +365,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1594,
+							"texid": 13
+						}
+					],
 					"name": "S_WingR",
 					"polys": 1594,
 					"verts": 799
@@ -235,6 +381,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1030,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Fox_Leg",
 					"polys": 1030,
 					"verts": 546
@@ -245,6 +397,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3455,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Fox_LFoot",
 					"polys": 3455,
 					"verts": 1735
@@ -255,6 +413,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3455,
+							"texid": 0
+						}
+					],
 					"name": "CM3D2_Fox_RFoot",
 					"polys": 3455,
 					"verts": 1735
@@ -265,6 +429,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 248,
+							"texid": 14
+						}
+					],
 					"name": "S_Tail",
 					"polys": 248,
 					"verts": 129
@@ -275,6 +445,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 630,
+							"texid": 15
+						}
+					],
 					"name": "CM3D2_Fox_Nail00",
 					"polys": 630,
 					"verts": 448
@@ -285,6 +461,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 415,
+							"texid": 15
+						}
+					],
 					"name": "CM3D2_Fox_Nail01",
 					"polys": 415,
 					"verts": 276
@@ -295,6 +477,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 414,
+							"texid": 15
+						}
+					],
 					"name": "CM3D2_Fox_Nail02",
 					"polys": 414,
 					"verts": 276
@@ -305,6 +493,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 336,
+							"texid": 16
+						}
+					],
 					"name": "CM3D2_Fox_Choker",
 					"polys": 336,
 					"verts": 172
@@ -315,6 +509,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2808,
+							"texid": 17
+						}
+					],
 					"name": "CM3D2_Fox_Cloth",
 					"polys": 2808,
 					"verts": 1712
@@ -325,6 +525,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2070,
+							"texid": 18
+						}
+					],
 					"name": "CM3D2_Fox_Lboots",
 					"polys": 2070,
 					"verts": 1111
@@ -335,6 +541,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2070,
+							"texid": 18
+						}
+					],
 					"name": "CM3D2_Fox_Rboots",
 					"polys": 2070,
 					"verts": 1111

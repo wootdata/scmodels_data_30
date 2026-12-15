@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 180,
+							"texid": 0
+						}
+					],
 					"name": "mandrilArms_mod",
 					"polys": 180,
 					"verts": 92
@@ -35,6 +41,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 166,
+							"texid": 1
+						}, 
+						{
+							"polys": 796,
+							"texid": 2
+						}, 
+						{
+							"polys": 62,
+							"texid": 3
+						}, 
+						{
+							"polys": 212,
+							"texid": 0
+						}, 
+						{
+							"polys": 94,
+							"texid": 4
+						}
+					],
 					"name": "mandrilBody_mod",
 					"polys": 1330,
 					"verts": 709
@@ -45,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2767,
+							"texid": 5
+						}
+					],
 					"name": "mandrilHair_mod",
 					"polys": 2767,
 					"verts": 1450

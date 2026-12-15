@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1526,
+							"texid": 0
+						}
+					],
 					"name": "kf_leg",
 					"polys": 1526,
 					"verts": 870
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3006,
+							"texid": 0
+						}
+					],
 					"name": "kf_body",
 					"polys": 3006,
 					"verts": 1670
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1096,
+							"texid": 0
+						}
+					],
 					"name": "kf_head",
 					"polys": 1096,
 					"verts": 647

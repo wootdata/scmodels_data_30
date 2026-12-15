@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 91,
+							"texid": 0
+						}, 
+						{
+							"polys": 1698,
+							"texid": 1
+						}, 
+						{
+							"polys": 1420,
+							"texid": 2
+						}
+					],
 					"name": "Haruhi_body",
 					"polys": 3209,
 					"verts": 1672
@@ -35,6 +49,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 378,
+							"texid": 3
+						}, 
+						{
+							"polys": 1718,
+							"texid": 4
+						}, 
+						{
+							"polys": 734,
+							"texid": 5
+						}, 
+						{
+							"polys": 13,
+							"texid": 6
+						}, 
+						{
+							"polys": 13,
+							"texid": 7
+						}, 
+						{
+							"polys": 24,
+							"texid": 8
+						}
+					],
 					"name": "Haruhi_head",
 					"polys": 2880,
 					"verts": 1557
@@ -45,6 +85,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1248,
+							"texid": 9
+						}, 
+						{
+							"polys": 828,
+							"texid": 10
+						}, 
+						{
+							"polys": 91,
+							"texid": 0
+						}, 
+						{
+							"polys": 296,
+							"texid": 11
+						}
+					],
 					"name": "Haruhi_legs",
 					"polys": 2463,
 					"verts": 1096

@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 618,
+							"texid": 0
+						}, 
+						{
+							"polys": 619,
+							"texid": 1
+						}, 
+						{
+							"polys": 1673,
+							"texid": 2
+						}
+					],
 					"name": "NERU",
 					"polys": 2910,
 					"verts": 1634

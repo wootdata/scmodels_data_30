@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1082,
+							"texid": 0
+						}, 
+						{
+							"polys": 357,
+							"texid": 1
+						}
+					],
 					"name": "leet",
 					"polys": 1439,
 					"verts": 747

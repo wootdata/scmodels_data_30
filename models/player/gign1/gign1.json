@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 740,
+							"texid": 0
+						}
+					],
 					"name": "gign",
 					"polys": 740,
 					"verts": 371

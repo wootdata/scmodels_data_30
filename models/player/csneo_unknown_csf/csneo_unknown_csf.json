@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2108,
+							"texid": 0
+						}
+					],
 					"name": "unknown_csf",
 					"polys": 2108,
 					"verts": 1078

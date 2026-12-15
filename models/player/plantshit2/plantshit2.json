@@ -4,6 +4,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 84,
+							"texid": 0
+						}
+					],
 					"name": "arc_bush",
 					"polys": 84,
 					"verts": 36

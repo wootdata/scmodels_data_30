@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1400,
+							"texid": 0
+						}, 
+						{
+							"polys": 354,
+							"texid": 1
+						}, 
+						{
+							"polys": 206,
+							"texid": 2
+						}, 
+						{
+							"polys": 210,
+							"texid": 3
+						}
+					],
 					"name": "xdm_ElfArcherF_reference_body",
 					"polys": 2170,
 					"verts": 1108
@@ -30,6 +48,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 428,
+							"texid": 3
+						}
+					],
 					"name": "xdm_ElfArcherF_reference_armor",
 					"polys": 428,
 					"verts": 267
@@ -40,11 +64,30 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 70,
+							"texid": 4
+						}, 
+						{
+							"polys": 172,
+							"texid": 5
+						}, 
+						{
+							"polys": 184,
+							"texid": 3
+						}, 
+						{
+							"polys": 32,
+							"texid": 6
+						}
+					],
 					"name": "xdm_ElfArcherF_reference_detail0",
 					"polys": 458,
 					"verts": 294

@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1594,
+							"texid": 0
+						}, 
+						{
+							"polys": 552,
+							"texid": 1
+						}
+					],
 					"name": "hanknotex",
 					"polys": 2146,
 					"verts": 1179

@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 177,
+							"texid": 0
+						}, 
+						{
+							"polys": 141,
+							"texid": 1
+						}, 
+						{
+							"polys": 100,
+							"texid": 2
+						}, 
+						{
+							"polys": 1906,
+							"texid": 3
+						}
+					],
 					"name": "bd_nf_m1",
 					"polys": 2324,
 					"verts": 1217
@@ -35,11 +53,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 366,
+							"texid": 4
+						}
+					],
 					"name": "defuse_f",
 					"polys": 366,
 					"verts": 213

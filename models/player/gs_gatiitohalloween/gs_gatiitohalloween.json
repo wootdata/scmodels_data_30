@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2626,
+							"texid": 0
+						}
+					],
 					"name": "manod",
 					"polys": 2626,
 					"verts": 1330
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2626,
+							"texid": 0
+						}
+					],
 					"name": "manoi",
 					"polys": 2626,
 					"verts": 1330
@@ -45,6 +57,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 461,
+							"texid": 0
+						}, 
+						{
+							"polys": 927,
+							"texid": 1
+						}, 
+						{
+							"polys": 964,
+							"texid": 2
+						}, 
+						{
+							"polys": 158,
+							"texid": 3
+						}, 
+						{
+							"polys": 377,
+							"texid": 4
+						}
+					],
 					"name": "cuerpo",
 					"polys": 2887,
 					"verts": 1600
@@ -55,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1098,
+							"texid": 5
+						}
+					],
 					"name": "OREJAS",
 					"polys": 1098,
 					"verts": 574
@@ -65,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 720,
+							"texid": 0
+						}
+					],
 					"name": "Cola",
 					"polys": 720,
 					"verts": 369
@@ -75,6 +121,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 720,
+							"texid": 0
+						}
+					],
 					"name": "Cola",
 					"polys": 720,
 					"verts": 369
@@ -85,6 +137,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 752,
+							"texid": 6
+						}
+					],
 					"name": "Calabaza",
 					"polys": 752,
 					"verts": 397
@@ -95,6 +153,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 288,
+							"texid": 7
+						}
+					],
 					"name": "fantasma",
 					"polys": 288,
 					"verts": 146

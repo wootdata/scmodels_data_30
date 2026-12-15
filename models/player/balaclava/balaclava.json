@@ -25,6 +25,56 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 382,
+							"texid": 0
+						}, 
+						{
+							"polys": 12,
+							"texid": 1
+						}, 
+						{
+							"polys": 260,
+							"texid": 2
+						}, 
+						{
+							"polys": 610,
+							"texid": 3
+						}, 
+						{
+							"polys": 516,
+							"texid": 4
+						}, 
+						{
+							"polys": 52,
+							"texid": 5
+						}, 
+						{
+							"polys": 64,
+							"texid": 6
+						}, 
+						{
+							"polys": 800,
+							"texid": 7
+						}, 
+						{
+							"polys": 208,
+							"texid": 8
+						}, 
+						{
+							"polys": 54,
+							"texid": 9
+						}, 
+						{
+							"polys": 24,
+							"texid": 10
+						}, 
+						{
+							"polys": 182,
+							"texid": 11
+						}
+					],
 					"name": "Raptor",
 					"polys": 3164,
 					"verts": 1682

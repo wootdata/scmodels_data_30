@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1712,
+							"texid": 0
+						}, 
+						{
+							"polys": 1030,
+							"texid": 1
+						}
+					],
 					"name": "mac1",
 					"polys": 2742,
 					"verts": 1483
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1616,
+							"texid": 1
+						}
+					],
 					"name": "mac2",
 					"polys": 1616,
 					"verts": 853
@@ -45,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3120,
+							"texid": 2
+						}
+					],
 					"name": "mac3",
 					"polys": 3120,
 					"verts": 1658

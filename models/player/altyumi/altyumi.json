@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1528,
+							"texid": 0
+						}
+					],
 					"name": "altyumi",
 					"polys": 1528,
 					"verts": 871

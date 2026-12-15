@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 366,
+							"texid": 0
+						}
+					],
 					"name": "gonome_Head",
 					"polys": 366,
 					"verts": 193
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2671,
+							"texid": 1
+						}
+					],
 					"name": "gonome_line",
 					"polys": 2671,
 					"verts": 1388
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2676,
+							"texid": 2
+						}
+					],
 					"name": "gonome_Face1",
 					"polys": 2676,
 					"verts": 1400
@@ -55,6 +73,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 596,
+							"texid": 3
+						}, 
+						{
+							"polys": 352,
+							"texid": 4
+						}, 
+						{
+							"polys": 352,
+							"texid": 5
+						}, 
+						{
+							"polys": 56,
+							"texid": 6
+						}, 
+						{
+							"polys": 215,
+							"texid": 7
+						}, 
+						{
+							"polys": 240,
+							"texid": 8
+						}
+					],
 					"name": "gonome_Face2",
 					"polys": 1811,
 					"verts": 1077
@@ -65,6 +109,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3886,
+							"texid": 9
+						}
+					],
 					"name": "gonome_FHair1",
 					"polys": 3886,
 					"verts": 2030
@@ -75,6 +125,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1951,
+							"texid": 9
+						}
+					],
 					"name": "gonome_FHair2",
 					"polys": 1951,
 					"verts": 1034
@@ -85,6 +141,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2027,
+							"texid": 9
+						}
+					],
 					"name": "gonome_FHair2a",
 					"polys": 2027,
 					"verts": 1120
@@ -95,6 +157,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1000,
+							"texid": 9
+						}
+					],
 					"name": "gonome_FHair3",
 					"polys": 1000,
 					"verts": 513
@@ -105,6 +173,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1000,
+							"texid": 9
+						}
+					],
 					"name": "gonome_FHair4",
 					"polys": 1000,
 					"verts": 513
@@ -115,6 +189,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2653,
+							"texid": 10
+						}
+					],
 					"name": "gonome_BHair1",
 					"polys": 2653,
 					"verts": 1379
@@ -125,6 +205,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 864,
+							"texid": 10
+						}
+					],
 					"name": "gonome_BHair2",
 					"polys": 864,
 					"verts": 498
@@ -135,6 +221,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 816,
+							"texid": 10
+						}
+					],
 					"name": "gonome_BHair2a",
 					"polys": 816,
 					"verts": 471
@@ -145,6 +237,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1109,
+							"texid": 10
+						}
+					],
 					"name": "gonome_BHair3",
 					"polys": 1109,
 					"verts": 597
@@ -155,6 +253,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1112,
+							"texid": 10
+						}
+					],
 					"name": "gonome_BHair4",
 					"polys": 1112,
 					"verts": 598
@@ -165,6 +269,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 722,
+							"texid": 10
+						}
+					],
 					"name": "gonome_BHair5",
 					"polys": 722,
 					"verts": 381
@@ -175,6 +285,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 300,
+							"texid": 11
+						}
+					],
 					"name": "gonome_aho",
 					"polys": 300,
 					"verts": 152
@@ -185,6 +301,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1296,
+							"texid": 0
+						}
+					],
 					"name": "gonome_Top",
 					"polys": 1296,
 					"verts": 724
@@ -195,6 +317,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1400,
+							"texid": 0
+						}, 
+						{
+							"polys": 432,
+							"texid": 12
+						}
+					],
 					"name": "gonome_Boobs",
 					"polys": 1832,
 					"verts": 965
@@ -205,6 +337,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 432,
+							"texid": 12
+						}
+					],
 					"name": "gonome_nipple",
 					"polys": 432,
 					"verts": 242
@@ -215,6 +353,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1416,
+							"texid": 0
+						}
+					],
 					"name": "gonome_Arm",
 					"polys": 1416,
 					"verts": 740
@@ -225,6 +369,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2513,
+							"texid": 0
+						}
+					],
 					"name": "gonome_LHand",
 					"polys": 2513,
 					"verts": 1263
@@ -235,6 +385,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2513,
+							"texid": 0
+						}
+					],
 					"name": "gonome_RHand",
 					"polys": 2513,
 					"verts": 1263
@@ -245,6 +401,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2508,
+							"texid": 13
+						}
+					],
 					"name": "gonome_Nail1",
 					"polys": 2508,
 					"verts": 1260
@@ -255,6 +417,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1672,
+							"texid": 13
+						}
+					],
 					"name": "gonome_Nail2",
 					"polys": 1672,
 					"verts": 840
@@ -265,6 +433,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2508,
+							"texid": 13
+						}
+					],
 					"name": "gonome_Nail3",
 					"polys": 2508,
 					"verts": 1260
@@ -275,6 +449,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1672,
+							"texid": 13
+						}
+					],
 					"name": "gonome_Nail4",
 					"polys": 1672,
 					"verts": 840
@@ -285,6 +465,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2286,
+							"texid": 0
+						}, 
+						{
+							"polys": 1426,
+							"texid": 14
+						}
+					],
 					"name": "gonome_Hip",
 					"polys": 3712,
 					"verts": 1921
@@ -295,6 +485,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 244,
+							"texid": 0
+						}, 
+						{
+							"polys": 958,
+							"texid": 15
+						}, 
+						{
+							"polys": 492,
+							"texid": 16
+						}
+					],
 					"name": "gonome_st1",
 					"polys": 1694,
 					"verts": 1055
@@ -305,6 +509,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 764,
+							"texid": 15
+						}
+					],
 					"name": "gonome_st3",
 					"polys": 764,
 					"verts": 388
@@ -315,6 +525,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 764,
+							"texid": 15
+						}
+					],
 					"name": "gonome_st4",
 					"polys": 764,
 					"verts": 388
@@ -325,6 +541,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1594,
+							"texid": 17
+						}
+					],
 					"name": "gonome_wing1",
 					"polys": 1594,
 					"verts": 799
@@ -335,6 +557,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1594,
+							"texid": 17
+						}
+					],
 					"name": "gonome_wing2",
 					"polys": 1594,
 					"verts": 799
@@ -345,6 +573,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 120,
+							"texid": 18
+						}
+					],
 					"name": "gonome_tail",
 					"polys": 120,
 					"verts": 65
@@ -355,6 +589,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2488,
+							"texid": 19
+						}
+					],
 					"name": "gonome_chain1",
 					"polys": 2488,
 					"verts": 1240
@@ -365,6 +605,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2488,
+							"texid": 19
+						}
+					],
 					"name": "gonome_chain2",
 					"polys": 2488,
 					"verts": 1240
@@ -375,6 +621,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 518,
+							"texid": 20
+						}, 
+						{
+							"polys": 116,
+							"texid": 21
+						}, 
+						{
+							"polys": 336,
+							"texid": 22
+						}
+					],
 					"name": "gonome_underwear",
 					"polys": 970,
 					"verts": 658

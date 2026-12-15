@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 870,
+							"texid": 0
+						}, 
+						{
+							"polys": 1396,
+							"texid": 1
+						}, 
+						{
+							"polys": 144,
+							"texid": 2
+						}, 
+						{
+							"polys": 977,
+							"texid": 3
+						}
+					],
 					"name": "malebody",
 					"polys": 3387,
 					"verts": 1839
@@ -35,6 +53,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1425,
+							"texid": 4
+						}, 
+						{
+							"polys": 320,
+							"texid": 5
+						}, 
+						{
+							"polys": 1289,
+							"texid": 6
+						}
+					],
 					"name": "head",
 					"polys": 3034,
 					"verts": 1631
@@ -45,6 +77,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2554,
+							"texid": 2
+						}, 
+						{
+							"polys": 140,
+							"texid": 7
+						}, 
+						{
+							"polys": 148,
+							"texid": 8
+						}
+					],
 					"name": "hands",
 					"polys": 2842,
 					"verts": 1475
@@ -55,6 +101,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 102,
+							"texid": 7
+						}, 
+						{
+							"polys": 2934,
+							"texid": 9
+						}
+					],
 					"name": "bot1",
 					"polys": 3036,
 					"verts": 1594
@@ -65,6 +121,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 102,
+							"texid": 7
+						}, 
+						{
+							"polys": 2934,
+							"texid": 9
+						}
+					],
 					"name": "shoe2",
 					"polys": 3036,
 					"verts": 1593
@@ -75,6 +141,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 870,
+							"texid": 0
+						}, 
+						{
+							"polys": 52,
+							"texid": 2
+						}, 
+						{
+							"polys": 837,
+							"texid": 10
+						}
+					],
 					"name": "otro",
 					"polys": 1759,
 					"verts": 1062
@@ -85,6 +165,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1329,
+							"texid": 2
+						}, 
+						{
+							"polys": 86,
+							"texid": 0
+						}, 
+						{
+							"polys": 1840,
+							"texid": 8
+						}
+					],
 					"name": "upper1",
 					"polys": 3255,
 					"verts": 1762
@@ -95,6 +189,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1329,
+							"texid": 2
+						}, 
+						{
+							"polys": 86,
+							"texid": 0
+						}, 
+						{
+							"polys": 1832,
+							"texid": 8
+						}
+					],
 					"name": "upper2",
 					"polys": 3247,
 					"verts": 1756

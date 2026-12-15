@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 72,
+							"texid": 0
+						}, 
+						{
+							"polys": 289,
+							"texid": 1
+						}, 
+						{
+							"polys": 571,
+							"texid": 2
+						}, 
+						{
+							"polys": 24,
+							"texid": 3
+						}
+					],
 					"name": "Barney_Legs",
 					"polys": 956,
 					"verts": 491
@@ -35,6 +53,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1473,
+							"texid": 0
+						}, 
+						{
+							"polys": 499,
+							"texid": 4
+						}, 
+						{
+							"polys": 499,
+							"texid": 2
+						}, 
+						{
+							"polys": 480,
+							"texid": 3
+						}
+					],
 					"name": "Barney_Torso",
 					"polys": 2951,
 					"verts": 1500
@@ -45,6 +81,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 62,
+							"texid": 5
+						}, 
+						{
+							"polys": 6,
+							"texid": 6
+						}, 
+						{
+							"polys": 6,
+							"texid": 7
+						}, 
+						{
+							"polys": 1146,
+							"texid": 8
+						}, 
+						{
+							"polys": 68,
+							"texid": 9
+						}, 
+						{
+							"polys": 72,
+							"texid": 10
+						}
+					],
 					"name": "Officer_Head",
 					"polys": 1360,
 					"verts": 758

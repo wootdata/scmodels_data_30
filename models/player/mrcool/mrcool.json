@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 546,
+							"texid": 0
+						}, 
+						{
+							"polys": 582,
+							"texid": 1
+						}
+					],
 					"name": "Gordon_60",
 					"polys": 1128,
 					"verts": 585

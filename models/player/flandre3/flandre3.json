@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 546,
+							"texid": 0
+						}, 
+						{
+							"polys": 288,
+							"texid": 1
+						}
+					],
 					"name": "body",
 					"polys": 834,
 					"verts": 476
@@ -30,6 +40,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1009,
+							"texid": 2
+						}, 
+						{
+							"polys": 1005,
+							"texid": 3
+						}
+					],
 					"name": "head",
 					"polys": 2014,
 					"verts": 855
@@ -40,6 +60,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 580,
+							"texid": 4
+						}
+					],
 					"name": "ribon",
 					"polys": 580,
 					"verts": 280
@@ -50,6 +76,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 184,
+							"texid": 5
+						}
+					],
 					"name": "wing",
 					"polys": 184,
 					"verts": 124
@@ -60,6 +92,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 866,
+							"texid": 6
+						}
+					],
 					"name": "dress",
 					"polys": 866,
 					"verts": 362
@@ -70,6 +108,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 80,
+							"texid": 7
+						}
+					],
 					"name": "dressop",
 					"polys": 80,
 					"verts": 36

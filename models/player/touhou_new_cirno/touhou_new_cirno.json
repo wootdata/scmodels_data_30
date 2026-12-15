@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2154,
+							"texid": 0
+						}
+					],
 					"name": "cirno1",
 					"polys": 2154,
 					"verts": 1157
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1362,
+							"texid": 0
+						}
+					],
 					"name": "cirno2",
 					"polys": 1362,
 					"verts": 746
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 998,
+							"texid": 0
+						}
+					],
 					"name": "cirno3",
 					"polys": 998,
 					"verts": 542
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 48,
+							"texid": 1
+						}
+					],
 					"name": "cirno4",
 					"polys": 48,
 					"verts": 36

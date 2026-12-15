@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 964,
+							"texid": 0
+						}, 
+						{
+							"polys": 608,
+							"texid": 1
+						}
+					],
 					"name": "USMC_Body_legs_Female",
 					"polys": 1572,
 					"verts": 402
@@ -30,6 +40,52 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 68,
+							"texid": 2
+						}, 
+						{
+							"polys": 68,
+							"texid": 3
+						}, 
+						{
+							"polys": 220,
+							"texid": 4
+						}, 
+						{
+							"polys": 360,
+							"texid": 5
+						}, 
+						{
+							"polys": 340,
+							"texid": 6
+						}, 
+						{
+							"polys": 126,
+							"texid": 7
+						}, 
+						{
+							"polys": 876,
+							"texid": 8
+						}, 
+						{
+							"polys": 852,
+							"texid": 9
+						}, 
+						{
+							"polys": 844,
+							"texid": 10
+						}, 
+						{
+							"polys": 122,
+							"texid": 11
+						}, 
+						{
+							"polys": 672,
+							"texid": 12
+						}
+					],
 					"name": "USMC_Body_torso_Female",
 					"polys": 4548,
 					"verts": 863
@@ -40,6 +96,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1511,
+							"texid": 13
+						}, 
+						{
+							"polys": 30,
+							"texid": 14
+						}, 
+						{
+							"polys": 193,
+							"texid": 15
+						}, 
+						{
+							"polys": 882,
+							"texid": 16
+						}
+					],
 					"name": "USMC_Fem_Head1",
 					"polys": 2616,
 					"verts": 1371
@@ -50,6 +124,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 656,
+							"texid": 17
+						}, 
+						{
+							"polys": 10,
+							"texid": 18
+						}, 
+						{
+							"polys": 300,
+							"texid": 19
+						}, 
+						{
+							"polys": 120,
+							"texid": 20
+						}, 
+						{
+							"polys": 639,
+							"texid": 21
+						}
+					],
 					"name": "USMC_PlateCarrier_Soucy",
 					"polys": 1725,
 					"verts": 890

@@ -20,6 +20,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 253,
+							"texid": 0
+						}, 
+						{
+							"polys": 4,
+							"texid": 1
+						}, 
+						{
+							"polys": 201,
+							"texid": 2
+						}, 
+						{
+							"polys": 2,
+							"texid": 3
+						}, 
+						{
+							"polys": 12,
+							"texid": 4
+						}, 
+						{
+							"polys": 340,
+							"texid": 5
+						}, 
+						{
+							"polys": 676,
+							"texid": 6
+						}
+					],
 					"name": "robo_1317_ap_gay_RoboDG",
 					"polys": 1488,
 					"verts": 852
@@ -30,6 +60,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2256,
+							"texid": 7
+						}, 
+						{
+							"polys": 872,
+							"texid": 8
+						}
+					],
 					"name": "robo_1317_ap_gay_uzis",
 					"polys": 3128,
 					"verts": 1851
@@ -40,6 +80,60 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 187,
+							"texid": 9
+						}, 
+						{
+							"polys": 3,
+							"texid": 10
+						}, 
+						{
+							"polys": 2,
+							"texid": 11
+						}, 
+						{
+							"polys": 2,
+							"texid": 12
+						}, 
+						{
+							"polys": 2,
+							"texid": 13
+						}, 
+						{
+							"polys": 290,
+							"texid": 14
+						}, 
+						{
+							"polys": 117,
+							"texid": 15
+						}, 
+						{
+							"polys": 7,
+							"texid": 16
+						}, 
+						{
+							"polys": 2,
+							"texid": 17
+						}, 
+						{
+							"polys": 1346,
+							"texid": 18
+						}, 
+						{
+							"polys": 24,
+							"texid": 19
+						}, 
+						{
+							"polys": 2,
+							"texid": 20
+						}, 
+						{
+							"polys": 40,
+							"texid": 21
+						}
+					],
 					"name": "robo_1317_ap_gay_gorrito",
 					"polys": 2024,
 					"verts": 1190
@@ -50,6 +144,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 210,
+							"texid": 22
+						}, 
+						{
+							"polys": 2800,
+							"texid": 23
+						}, 
+						{
+							"polys": 84,
+							"texid": 24
+						}, 
+						{
+							"polys": 84,
+							"texid": 25
+						}, 
+						{
+							"polys": 194,
+							"texid": 26
+						}
+					],
 					"name": "robo_1317_ap_gay_pipboy",
 					"polys": 3372,
 					"verts": 1980

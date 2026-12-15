@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 140,
+							"texid": 0
+						}
+					],
 					"name": "BA_Aris_Maid_Halo",
 					"polys": 140,
 					"verts": 72
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 140,
+							"texid": 1
+						}
+					],
 					"name": "BA_Aris_Maid_Toon_Halo",
 					"polys": 140,
 					"verts": 72
@@ -45,6 +57,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 344,
+							"texid": 2
+						}, 
+						{
+							"polys": 1088,
+							"texid": 3
+						}
+					],
 					"name": "BA_Aris_Maid_Hair",
 					"polys": 1432,
 					"verts": 794
@@ -55,6 +77,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 344,
+							"texid": 4
+						}, 
+						{
+							"polys": 1088,
+							"texid": 5
+						}
+					],
 					"name": "BA_Aris_Maid_Toon_Hair",
 					"polys": 1432,
 					"verts": 794
@@ -65,6 +97,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 28,
+							"texid": 2
+						}, 
+						{
+							"polys": 1169,
+							"texid": 3
+						}
+					],
 					"name": "BA_Aris_Maid_Pony",
 					"polys": 1197,
 					"verts": 614
@@ -75,6 +117,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 28,
+							"texid": 4
+						}, 
+						{
+							"polys": 1169,
+							"texid": 5
+						}
+					],
 					"name": "BA_Aris_Maid_Toon_Pony",
 					"polys": 1197,
 					"verts": 614
@@ -85,6 +137,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 694,
+							"texid": 6
+						}, 
+						{
+							"polys": 360,
+							"texid": 7
+						}, 
+						{
+							"polys": 32,
+							"texid": 8
+						}
+					],
 					"name": "BA_Aris_Maid_Head",
 					"polys": 1086,
 					"verts": 767
@@ -95,6 +161,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 472,
+							"texid": 9
+						}
+					],
 					"name": "BA_Aris_Maid_Toon_Head",
 					"polys": 472,
 					"verts": 271
@@ -105,6 +177,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 700,
+							"texid": 2
+						}
+					],
 					"name": "BA_Aris_Maid_Op",
 					"polys": 700,
 					"verts": 422
@@ -115,6 +193,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 700,
+							"texid": 4
+						}
+					],
 					"name": "BA_Aris_Maid_Toon_Op",
 					"polys": 700,
 					"verts": 422
@@ -125,6 +209,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2372,
+							"texid": 2
+						}, 
+						{
+							"polys": 34,
+							"texid": 6
+						}
+					],
 					"name": "BA_Aris_Maid_Body",
 					"polys": 2406,
 					"verts": 1272
@@ -135,6 +229,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2372,
+							"texid": 4
+						}, 
+						{
+							"polys": 34,
+							"texid": 9
+						}
+					],
 					"name": "BA_Aris_Maid_Toon_Body",
 					"polys": 2406,
 					"verts": 1272
@@ -145,6 +249,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 716,
+							"texid": 2
+						}
+					],
 					"name": "BA_Aris_Maid_Leg",
 					"polys": 716,
 					"verts": 389
@@ -155,6 +265,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 716,
+							"texid": 4
+						}
+					],
 					"name": "BA_Aris_Maid_Toon_Leg",
 					"polys": 716,
 					"verts": 389

@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 84,
+							"texid": 0
+						}, 
+						{
+							"polys": 1246,
+							"texid": 1
+						}, 
+						{
+							"polys": 134,
+							"texid": 2
+						}, 
+						{
+							"polys": 920,
+							"texid": 3
+						}
+					],
 					"name": "dm_skel",
 					"polys": 2384,
 					"verts": 1248

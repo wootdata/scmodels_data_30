@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 232,
+							"texid": 0
+						}
+					],
 					"name": "bigrat_Rat_Template_Biped1",
 					"polys": 232,
 					"verts": 118

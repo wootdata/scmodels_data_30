@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2201,
+							"texid": 0
+						}, 
+						{
+							"polys": 525,
+							"texid": 1
+						}, 
+						{
+							"polys": 168,
+							"texid": 2
+						}
+					],
 					"name": "stormtrooper",
 					"polys": 2894,
 					"verts": 1708
@@ -35,6 +49,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 42,
+							"texid": 0
+						}
+					],
 					"name": "holster",
 					"polys": 42,
 					"verts": 24

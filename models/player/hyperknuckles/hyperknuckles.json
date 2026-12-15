@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 24,
+							"texid": 0
+						}, 
+						{
+							"polys": 2092,
+							"texid": 1
+						}, 
+						{
+							"polys": 154,
+							"texid": 2
+						}, 
+						{
+							"polys": 18,
+							"texid": 3
+						}, 
+						{
+							"polys": 48,
+							"texid": 4
+						}, 
+						{
+							"polys": 32,
+							"texid": 5
+						}
+					],
 					"name": "Knuckles_nohand",
 					"polys": 2368,
 					"verts": 1316

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 908,
+							"texid": 0
+						}
+					],
 					"name": "body_ref",
 					"polys": 908,
 					"verts": 457
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 220,
+							"texid": 1
+						}, 
+						{
+							"polys": 188,
+							"texid": 0
+						}
+					],
 					"name": "op_ref",
 					"polys": 408,
 					"verts": 209

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2142,
+							"texid": 0
+						}
+					],
 					"name": "aya_body",
 					"polys": 2142,
 					"verts": 1100
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1898,
+							"texid": 1
+						}
+					],
 					"name": "aya_eyeschrome",
 					"polys": 1898,
 					"verts": 1022
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2114,
+							"texid": 0
+						}
+					],
 					"name": "aya_face",
 					"polys": 2114,
 					"verts": 1136
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1579,
+							"texid": 0
+						}
+					],
 					"name": "aya_hair",
 					"polys": 1579,
 					"verts": 814
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2008,
+							"texid": 0
+						}
+					],
 					"name": "aya_hands",
 					"polys": 2008,
 					"verts": 1016
@@ -75,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1986,
+							"texid": 0
+						}
+					],
 					"name": "aya_legs",
 					"polys": 1986,
 					"verts": 1021
@@ -85,6 +121,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 498,
+							"texid": 0
+						}
+					],
 					"name": "aya_skirt",
 					"polys": 498,
 					"verts": 272
@@ -95,6 +137,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 576,
+							"texid": 2
+						}
+					],
 					"name": "aya_xwx",
 					"polys": 576,
 					"verts": 233

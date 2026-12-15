@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3233,
+							"texid": 0
+						}
+					],
 					"name": "KAGOME_HEAD",
 					"polys": 3233,
 					"verts": 1715
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 862,
+							"texid": 1
+						}
+					],
 					"name": "KAGOME_LEGS",
 					"polys": 862,
 					"verts": 451
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2958,
+							"texid": 1
+						}
+					],
 					"name": "KAGOME_TORSO",
 					"polys": 2958,
 					"verts": 1575

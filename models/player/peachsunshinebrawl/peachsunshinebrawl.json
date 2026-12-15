@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 40,
+							"texid": 0
+						}, 
+						{
+							"polys": 860,
+							"texid": 1
+						}, 
+						{
+							"polys": 1604,
+							"texid": 2
+						}, 
+						{
+							"polys": 204,
+							"texid": 3
+						}
+					],
 					"name": "PeachSunBrawl1",
 					"polys": 2708,
 					"verts": 1431
@@ -30,6 +48,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 72,
+							"texid": 4
+						}, 
+						{
+							"polys": 498,
+							"texid": 2
+						}, 
+						{
+							"polys": 2474,
+							"texid": 1
+						}
+					],
 					"name": "PeachSunBrawl2",
 					"polys": 3044,
 					"verts": 1606

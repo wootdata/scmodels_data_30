@@ -25,6 +25,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 554,
+							"texid": 0
+						}, 
+						{
+							"polys": 282,
+							"texid": 1
+						}, 
+						{
+							"polys": 138,
+							"texid": 2
+						}, 
+						{
+							"polys": 424,
+							"texid": 3
+						}, 
+						{
+							"polys": 781,
+							"texid": 4
+						}, 
+						{
+							"polys": 62,
+							"texid": 5
+						}, 
+						{
+							"polys": 593,
+							"texid": 6
+						}, 
+						{
+							"polys": 178,
+							"texid": 7
+						}, 
+						{
+							"polys": 100,
+							"texid": 8
+						}
+					],
 					"name": "pilot_ref",
 					"polys": 3112,
 					"verts": 1574

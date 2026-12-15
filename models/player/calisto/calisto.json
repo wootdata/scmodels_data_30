@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 92,
+							"texid": 0
+						}, 
+						{
+							"polys": 71,
+							"texid": 1
+						}, 
+						{
+							"polys": 854,
+							"texid": 2
+						}
+					],
 					"name": "Calisto",
 					"polys": 1017,
 					"verts": 511

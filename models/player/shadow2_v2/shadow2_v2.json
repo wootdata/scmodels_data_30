@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 376,
+							"texid": 0
+						}, 
+						{
+							"polys": 54,
+							"texid": 1
+						}
+					],
 					"name": "DM_Massn_Reference",
 					"polys": 430,
 					"verts": 233

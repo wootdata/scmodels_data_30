@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 449,
+							"texid": 0
+						}, 
+						{
+							"polys": 9,
+							"texid": 1
+						}, 
+						{
+							"polys": 4,
+							"texid": 2
+						}, 
+						{
+							"polys": 16,
+							"texid": 3
+						}, 
+						{
+							"polys": 126,
+							"texid": 4
+						}
+					],
 					"name": "hgrunt_reference",
 					"polys": 604,
 					"verts": 327

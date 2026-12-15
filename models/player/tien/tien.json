@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 332,
+							"texid": 0
+						}, 
+						{
+							"polys": 804,
+							"texid": 1
+						}
+					],
 					"name": "tienlegs",
 					"polys": 1136,
 					"verts": 570
@@ -35,6 +45,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2252,
+							"texid": 0
+						}, 
+						{
+							"polys": 150,
+							"texid": 1
+						}, 
+						{
+							"polys": 1262,
+							"texid": 2
+						}
+					],
 					"name": "tien",
 					"polys": 3664,
 					"verts": 1866

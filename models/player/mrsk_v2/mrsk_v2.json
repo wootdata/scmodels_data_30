@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2808,
+							"texid": 0
+						}
+					],
 					"name": "MRSK",
 					"polys": 2808,
 					"verts": 1831

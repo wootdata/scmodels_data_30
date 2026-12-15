@@ -20,11 +20,23 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 602,
+							"texid": 0
+						}
+					],
 					"name": "tigger",
 					"polys": 602,
 					"verts": 307
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 602,
+							"texid": 0
+						}
+					],
 					"name": "tigger_2",
 					"polys": 602,
 					"verts": 307

@@ -25,11 +25,55 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 862,
+							"texid": 0
+						}, 
+						{
+							"polys": 249,
+							"texid": 1
+						}, 
+						{
+							"polys": 68,
+							"texid": 2
+						}, 
+						{
+							"polys": 240,
+							"texid": 3
+						}, 
+						{
+							"polys": 120,
+							"texid": 4
+						}
+					],
 					"name": "test_biped1",
 					"polys": 1539,
 					"verts": 801
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 862,
+							"texid": 0
+						}, 
+						{
+							"polys": 249,
+							"texid": 1
+						}, 
+						{
+							"polys": 68,
+							"texid": 2
+						}, 
+						{
+							"polys": 240,
+							"texid": 3
+						}, 
+						{
+							"polys": 120,
+							"texid": 4
+						}
+					],
 					"name": "test_Hi-ResDM1",
 					"polys": 1539,
 					"verts": 801

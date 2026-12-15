@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 368,
+							"texid": 0
+						}
+					],
 					"name": "grunt(reference)",
 					"polys": 368,
 					"verts": 199

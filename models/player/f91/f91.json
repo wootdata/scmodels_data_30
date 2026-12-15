@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1128,
+							"texid": 0
+						}, 
+						{
+							"polys": 1320,
+							"texid": 1
+						}, 
+						{
+							"polys": 8,
+							"texid": 2
+						}, 
+						{
+							"polys": 780,
+							"texid": 3
+						}
+					],
 					"name": "F91_GUNDAM1",
 					"polys": 3236,
 					"verts": 1812
@@ -35,6 +53,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 278,
+							"texid": 4
+						}, 
+						{
+							"polys": 696,
+							"texid": 5
+						}
+					],
 					"name": "F91_GUNDAM2",
 					"polys": 974,
 					"verts": 584
@@ -45,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 308,
+							"texid": 6
+						}
+					],
 					"name": "F91_GUNDAM3",
 					"polys": 308,
 					"verts": 196

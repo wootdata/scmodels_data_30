@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 808,
+							"texid": 0
+						}, 
+						{
+							"polys": 142,
+							"texid": 1
+						}
+					],
 					"name": "duke",
 					"polys": 950,
 					"verts": 519

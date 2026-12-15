@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1618,
+							"texid": 0
+						}
+					],
 					"name": "Hifumi_hair",
 					"polys": 1618,
 					"verts": 825
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1618,
+							"texid": 1
+						}
+					],
 					"name": "out_Hifumi_hair",
 					"polys": 1618,
 					"verts": 825
@@ -45,6 +57,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 32,
+							"texid": 2
+						}, 
+						{
+							"polys": 164,
+							"texid": 3
+						}, 
+						{
+							"polys": 524,
+							"texid": 4
+						}, 
+						{
+							"polys": 20,
+							"texid": 0
+						}
+					],
 					"name": "Hifumi_head",
 					"polys": 740,
 					"verts": 459
@@ -55,6 +85,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 524,
+							"texid": 1
+						}
+					],
 					"name": "out_Hifumi_head",
 					"polys": 524,
 					"verts": 307
@@ -65,6 +101,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 560,
+							"texid": 5
+						}
+					],
 					"name": "Hifumi_halo",
 					"polys": 560,
 					"verts": 276
@@ -75,6 +117,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 952,
+							"texid": 0
+						}
+					],
 					"name": "Hifumi_twintail",
 					"polys": 952,
 					"verts": 508
@@ -85,6 +133,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 952,
+							"texid": 1
+						}
+					],
 					"name": "out_Hifumi_twintail",
 					"polys": 952,
 					"verts": 508
@@ -95,6 +149,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1574,
+							"texid": 6
+						}
+					],
 					"name": "Hifumi_body",
 					"polys": 1574,
 					"verts": 855
@@ -105,6 +165,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1574,
+							"texid": 1
+						}
+					],
 					"name": "out_Hifumi_body",
 					"polys": 1574,
 					"verts": 855
@@ -115,6 +181,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1880,
+							"texid": 6
+						}
+					],
 					"name": "Hifumi_op",
 					"polys": 1880,
 					"verts": 1032
@@ -125,6 +197,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1880,
+							"texid": 1
+						}
+					],
 					"name": "out_Hifumi_op",
 					"polys": 1880,
 					"verts": 1032
@@ -135,6 +213,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 622,
+							"texid": 6
+						}
+					],
 					"name": "Hifumi_leg",
 					"polys": 622,
 					"verts": 337
@@ -145,6 +229,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 622,
+							"texid": 1
+						}
+					],
 					"name": "out_Hifumi_leg",
 					"polys": 622,
 					"verts": 337

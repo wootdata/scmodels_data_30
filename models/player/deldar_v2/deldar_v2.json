@@ -20,6 +20,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 156,
+							"texid": 0
+						}, 
+						{
+							"polys": 74,
+							"texid": 1
+						}, 
+						{
+							"polys": 72,
+							"texid": 2
+						}, 
+						{
+							"polys": 345,
+							"texid": 3
+						}, 
+						{
+							"polys": 63,
+							"texid": 4
+						}, 
+						{
+							"polys": 68,
+							"texid": 5
+						}, 
+						{
+							"polys": 62,
+							"texid": 6
+						}, 
+						{
+							"polys": 36,
+							"texid": 7
+						}, 
+						{
+							"polys": 123,
+							"texid": 8
+						}
+					],
 					"name": "delder",
 					"polys": 999,
 					"verts": 499

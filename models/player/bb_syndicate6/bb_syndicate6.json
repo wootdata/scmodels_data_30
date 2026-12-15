@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 203,
+							"texid": 0
+						}, 
+						{
+							"polys": 328,
+							"texid": 1
+						}, 
+						{
+							"polys": 188,
+							"texid": 2
+						}, 
+						{
+							"polys": 247,
+							"texid": 3
+						}
+					],
 					"name": "chris",
 					"polys": 966,
 					"verts": 506

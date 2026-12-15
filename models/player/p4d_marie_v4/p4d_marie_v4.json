@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1534,
+							"texid": 0
+						}
+					],
 					"name": "lushhair",
 					"polys": 1534,
 					"verts": 799
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1408,
+							"texid": 1
+						}, 
+						{
+							"polys": 1228,
+							"texid": 2
+						}
+					],
 					"name": "nohead",
 					"polys": 2636,
 					"verts": 1279
@@ -45,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 5243,
+							"texid": 2
+						}
+					],
 					"name": "meat",
 					"polys": 5243,
 					"verts": 1983
@@ -55,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1406,
+							"texid": 2
+						}
+					],
 					"name": "bagger",
 					"polys": 1406,
 					"verts": 388
@@ -65,6 +93,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1054,
+							"texid": 2
+						}
+					],
 					"name": "arms",
 					"polys": 1054,
 					"verts": 597
@@ -75,6 +109,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1626,
+							"texid": 2
+						}
+					],
 					"name": "hands",
 					"polys": 1626,
 					"verts": 824
@@ -85,6 +125,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2060,
+							"texid": 2
+						}
+					],
 					"name": "gams",
 					"polys": 2060,
 					"verts": 1141
@@ -95,6 +141,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 52,
+							"texid": 1
+						}
+					],
 					"name": "eyes",
 					"polys": 52,
 					"verts": 56

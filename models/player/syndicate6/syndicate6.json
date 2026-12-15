@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 477,
+							"texid": 0
+						}, 
+						{
+							"polys": 10,
+							"texid": 1
+						}, 
+						{
+							"polys": 196,
+							"texid": 2
+						}, 
+						{
+							"polys": 337,
+							"texid": 3
+						}
+					],
 					"name": "crime1",
 					"polys": 1020,
 					"verts": 533
@@ -35,11 +53,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 72,
+							"texid": 4
+						}
+					],
 					"name": "hacktool",
 					"polys": 72,
 					"verts": 40

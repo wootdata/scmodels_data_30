@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 508,
+							"texid": 0
+						}, 
+						{
+							"polys": 226,
+							"texid": 1
+						}, 
+						{
+							"polys": 329,
+							"texid": 2
+						}, 
+						{
+							"polys": 533,
+							"texid": 3
+						}
+					],
 					"name": "a_simon_new",
 					"polys": 1596,
 					"verts": 793
@@ -30,6 +48,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1972,
+							"texid": 4
+						}, 
+						{
+							"polys": 24,
+							"texid": 5
+						}, 
+						{
+							"polys": 24,
+							"texid": 6
+						}, 
+						{
+							"polys": 197,
+							"texid": 7
+						}
+					],
 					"name": "airborne_head",
 					"polys": 2217,
 					"verts": 1184
@@ -40,6 +76,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 5122,
+							"texid": 8
+						}
+					],
 					"name": "hair",
 					"polys": 5122,
 					"verts": 951
@@ -50,6 +92,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 586,
+							"texid": 9
+						}
+					],
 					"name": "GORDON_HEV_BODY",
 					"polys": 586,
 					"verts": 300

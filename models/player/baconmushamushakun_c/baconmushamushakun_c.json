@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 412,
+							"texid": 0
+						}, 
+						{
+							"polys": 334,
+							"texid": 1
+						}
+					],
 					"name": "baconc_ref",
 					"polys": 746,
 					"verts": 547
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 412,
+							"texid": 2
+						}
+					],
 					"name": "bacon_toon",
 					"polys": 412,
 					"verts": 212

@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 183,
+							"texid": 0
+						}, 
+						{
+							"polys": 120,
+							"texid": 1
+						}, 
+						{
+							"polys": 293,
+							"texid": 2
+						}, 
+						{
+							"polys": 482,
+							"texid": 3
+						}, 
+						{
+							"polys": 180,
+							"texid": 4
+						}, 
+						{
+							"polys": 320,
+							"texid": 5
+						}, 
+						{
+							"polys": 438,
+							"texid": 6
+						}
+					],
 					"name": "assassin",
 					"polys": 2016,
 					"verts": 1126
@@ -35,6 +65,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 116,
+							"texid": 7
+						}, 
+						{
+							"polys": 20,
+							"texid": 8
+						}, 
+						{
+							"polys": 730,
+							"texid": 9
+						}
+					],
 					"name": "equip",
 					"polys": 866,
 					"verts": 532

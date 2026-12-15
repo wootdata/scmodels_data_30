@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 231,
+							"texid": 0
+						}, 
+						{
+							"polys": 383,
+							"texid": 1
+						}, 
+						{
+							"polys": 520,
+							"texid": 2
+						}, 
+						{
+							"polys": 701,
+							"texid": 3
+						}, 
+						{
+							"polys": 512,
+							"texid": 4
+						}, 
+						{
+							"polys": 457,
+							"texid": 5
+						}
+					],
 					"name": "mizugi",
 					"polys": 2804,
 					"verts": 1530
@@ -35,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 324,
+							"texid": 4
+						}
+					],
 					"name": "dualtail",
 					"polys": 324,
 					"verts": 169

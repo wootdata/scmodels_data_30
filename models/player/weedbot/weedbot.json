@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 262,
+							"texid": 0
+						}, 
+						{
+							"polys": 1502,
+							"texid": 1
+						}
+					],
 					"name": "robot_player_torso",
 					"polys": 1764,
 					"verts": 961
@@ -35,6 +45,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1060,
+							"texid": 2
+						}, 
+						{
+							"polys": 689,
+							"texid": 1
+						}
+					],
 					"name": "robot_player_legs",
 					"polys": 1749,
 					"verts": 969

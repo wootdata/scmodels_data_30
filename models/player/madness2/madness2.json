@@ -4,11 +4,55 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 96,
+							"texid": 0
+						}, 
+						{
+							"polys": 152,
+							"texid": 1
+						}, 
+						{
+							"polys": 16,
+							"texid": 2
+						}, 
+						{
+							"polys": 160,
+							"texid": 3
+						}, 
+						{
+							"polys": 424,
+							"texid": 4
+						}
+					],
 					"name": "madness",
 					"polys": 848,
 					"verts": 460
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 96,
+							"texid": 0
+						}, 
+						{
+							"polys": 152,
+							"texid": 1
+						}, 
+						{
+							"polys": 16,
+							"texid": 2
+						}, 
+						{
+							"polys": 160,
+							"texid": 3
+						}, 
+						{
+							"polys": 424,
+							"texid": 4
+						}
+					],
 					"name": "madness",
 					"polys": 848,
 					"verts": 460

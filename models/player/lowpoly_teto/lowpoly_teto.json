@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1900,
+							"texid": 0
+						}
+					],
 					"name": "skeleton_basic",
 					"polys": 1900,
 					"verts": 1042

@@ -20,11 +20,39 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 422,
+							"texid": 0
+						}, 
+						{
+							"polys": 116,
+							"texid": 1
+						}, 
+						{
+							"polys": 12,
+							"texid": 2
+						}
+					],
 					"name": "soldier",
 					"polys": 550,
 					"verts": 292
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 422,
+							"texid": 0
+						}, 
+						{
+							"polys": 116,
+							"texid": 1
+						}, 
+						{
+							"polys": 12,
+							"texid": 2
+						}
+					],
 					"name": "soldier",
 					"polys": 550,
 					"verts": 292

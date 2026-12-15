@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 380,
+							"texid": 0
+						}, 
+						{
+							"polys": 472,
+							"texid": 1
+						}, 
+						{
+							"polys": 776,
+							"texid": 2
+						}, 
+						{
+							"polys": 794,
+							"texid": 3
+						}
+					],
 					"name": "../Kikyo/xdm_kikyo_reference_sms_body",
 					"polys": 2422,
 					"verts": 1243
@@ -30,6 +48,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 656,
+							"texid": 2
+						}, 
+						{
+							"polys": 152,
+							"texid": 4
+						}, 
+						{
+							"polys": 162,
+							"texid": 0
+						}
+					],
 					"name": "../Kikyo/xdm_kikyo_reference_sms_kimono_top",
 					"polys": 970,
 					"verts": 535
@@ -40,11 +72,23 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 544,
+							"texid": 2
+						}
+					],
 					"name": "../Kikyo/xdm_kikyo_reference_sms_kimono_btm1",
 					"polys": 544,
 					"verts": 222
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 540,
+							"texid": 2
+						}
+					],
 					"name": "../Kikyo/xdm_kikyo_reference_sms_kimono_btm2",
 					"polys": 540,
 					"verts": 222
@@ -55,6 +99,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1647,
+							"texid": 0
+						}, 
+						{
+							"polys": 46,
+							"texid": 5
+						}, 
+						{
+							"polys": 264,
+							"texid": 6
+						}
+					],
 					"name": "../Kikyo/xdm_kikyo_reference_sms_head",
 					"polys": 1957,
 					"verts": 1050

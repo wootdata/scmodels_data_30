@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 624,
+							"texid": 0
+						}
+					],
 					"name": "harry_smooth",
 					"polys": 624,
 					"verts": 328

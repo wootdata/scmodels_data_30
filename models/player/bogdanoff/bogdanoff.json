@@ -4,6 +4,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 784,
+							"texid": 0
+						}, 
+						{
+							"polys": 139,
+							"texid": 1
+						}, 
+						{
+							"polys": 448,
+							"texid": 2
+						}, 
+						{
+							"polys": 28,
+							"texid": 3
+						}
+					],
 					"name": "bog_torso",
 					"polys": 1399,
 					"verts": 665
@@ -14,6 +32,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3452,
+							"texid": 3
+						}
+					],
 					"name": "bog_head",
 					"polys": 3452,
 					"verts": 1793
@@ -24,6 +48,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 312,
+							"texid": 1
+						}, 
+						{
+							"polys": 414,
+							"texid": 0
+						}
+					],
 					"name": "bog_legs",
 					"polys": 726,
 					"verts": 369

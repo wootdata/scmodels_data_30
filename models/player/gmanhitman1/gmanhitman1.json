@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 244,
+							"texid": 0
+						}, 
+						{
+							"polys": 1018,
+							"texid": 1
+						}, 
+						{
+							"polys": 265,
+							"texid": 2
+						}, 
+						{
+							"polys": 491,
+							"texid": 3
+						}, 
+						{
+							"polys": 12,
+							"texid": 4
+						}, 
+						{
+							"polys": 285,
+							"texid": 5
+						}, 
+						{
+							"polys": 80,
+							"texid": 6
+						}
+					],
 					"name": "hdgman",
 					"polys": 2395,
 					"verts": 1256

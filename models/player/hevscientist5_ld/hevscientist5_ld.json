@@ -20,6 +20,52 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 240,
+							"texid": 0
+						}, 
+						{
+							"polys": 120,
+							"texid": 1
+						}, 
+						{
+							"polys": 12,
+							"texid": 2
+						}, 
+						{
+							"polys": 42,
+							"texid": 3
+						}, 
+						{
+							"polys": 8,
+							"texid": 4
+						}, 
+						{
+							"polys": 54,
+							"texid": 5
+						}, 
+						{
+							"polys": 16,
+							"texid": 6
+						}, 
+						{
+							"polys": 292,
+							"texid": 7
+						}, 
+						{
+							"polys": 14,
+							"texid": 8
+						}, 
+						{
+							"polys": 48,
+							"texid": 9
+						}, 
+						{
+							"polys": 86,
+							"texid": 10
+						}
+					],
 					"name": "hevscientist5_body_ref",
 					"polys": 932,
 					"verts": 489

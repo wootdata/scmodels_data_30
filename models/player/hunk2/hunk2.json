@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 720,
+							"texid": 0
+						}, 
+						{
+							"polys": 1128,
+							"texid": 1
+						}, 
+						{
+							"polys": 184,
+							"texid": 2
+						}
+					],
 					"name": "Hunk_01",
 					"polys": 2032,
 					"verts": 1463
@@ -30,6 +44,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1264,
+							"texid": 1
+						}
+					],
 					"name": "Hunk_02",
 					"polys": 1264,
 					"verts": 997
@@ -40,6 +60,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1076,
+							"texid": 3
+						}, 
+						{
+							"polys": 1,
+							"texid": 0
+						}
+					],
 					"name": "Hunk_03",
 					"polys": 1077,
 					"verts": 719
@@ -50,6 +80,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 161,
+							"texid": 3
+						}, 
+						{
+							"polys": 982,
+							"texid": 0
+						}, 
+						{
+							"polys": 358,
+							"texid": 2
+						}, 
+						{
+							"polys": 598,
+							"texid": 4
+						}
+					],
 					"name": "Hunk_04",
 					"polys": 2099,
 					"verts": 1161

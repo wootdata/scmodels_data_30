@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1130,
+							"texid": 0
+						}, 
+						{
+							"polys": 120,
+							"texid": 1
+						}, 
+						{
+							"polys": 240,
+							"texid": 2
+						}, 
+						{
+							"polys": 10,
+							"texid": 3
+						}
+					],
 					"name": "TeleTubby",
 					"polys": 1500,
 					"verts": 800

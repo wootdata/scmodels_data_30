@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3480,
+							"texid": 0
+						}, 
+						{
+							"polys": 36,
+							"texid": 1
+						}
+					],
 					"name": "Mario_Body",
 					"polys": 3516,
 					"verts": 1808
@@ -30,6 +40,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 176,
+							"texid": 2
+						}, 
+						{
+							"polys": 2484,
+							"texid": 3
+						}
+					],
 					"name": "Mario_Head",
 					"polys": 2660,
 					"verts": 1430
@@ -40,6 +60,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 616,
+							"texid": 4
+						}, 
+						{
+							"polys": 912,
+							"texid": 5
+						}, 
+						{
+							"polys": 1039,
+							"texid": 6
+						}
+					],
 					"name": "Mario_Hat",
 					"polys": 2567,
 					"verts": 1340
@@ -50,6 +84,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2412,
+							"texid": 7
+						}
+					],
 					"name": "Mario_Hand",
 					"polys": 2412,
 					"verts": 1222

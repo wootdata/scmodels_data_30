@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 204,
+							"texid": 0
+						}, 
+						{
+							"polys": 286,
+							"texid": 1
+						}, 
+						{
+							"polys": 24,
+							"texid": 2
+						}, 
+						{
+							"polys": 1250,
+							"texid": 3
+						}
+					],
 					"name": "robot_player_torso_new",
 					"polys": 1764,
 					"verts": 961
@@ -35,6 +53,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1454,
+							"texid": 4
+						}
+					],
 					"name": "robot_player_torso_chrome",
 					"polys": 1454,
 					"verts": 854
@@ -45,6 +69,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 983,
+							"texid": 5
+						}, 
+						{
+							"polys": 625,
+							"texid": 3
+						}
+					],
 					"name": "robot_player_legs_new",
 					"polys": 1608,
 					"verts": 917
@@ -55,6 +89,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 141,
+							"texid": 1
+						}, 
+						{
+							"polys": 1608,
+							"texid": 4
+						}
+					],
 					"name": "robot_player_legs_chrome",
 					"polys": 1749,
 					"verts": 969

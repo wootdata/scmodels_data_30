@@ -25,6 +25,60 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 610,
+							"texid": 0
+						}, 
+						{
+							"polys": 516,
+							"texid": 1
+						}, 
+						{
+							"polys": 52,
+							"texid": 2
+						}, 
+						{
+							"polys": 64,
+							"texid": 3
+						}, 
+						{
+							"polys": 800,
+							"texid": 4
+						}, 
+						{
+							"polys": 206,
+							"texid": 5
+						}, 
+						{
+							"polys": 54,
+							"texid": 6
+						}, 
+						{
+							"polys": 24,
+							"texid": 7
+						}, 
+						{
+							"polys": 182,
+							"texid": 8
+						}, 
+						{
+							"polys": 68,
+							"texid": 9
+						}, 
+						{
+							"polys": 142,
+							"texid": 10
+						}, 
+						{
+							"polys": 48,
+							"texid": 11
+						}, 
+						{
+							"polys": 460,
+							"texid": 12
+						}
+					],
 					"name": "angel_swat_sniperb",
 					"polys": 3226,
 					"verts": 1700
@@ -35,6 +89,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 79,
+							"texid": 13
+						}, 
+						{
+							"polys": 194,
+							"texid": 14
+						}, 
+						{
+							"polys": 370,
+							"texid": 15
+						}, 
+						{
+							"polys": 210,
+							"texid": 16
+						}, 
+						{
+							"polys": 249,
+							"texid": 17
+						}, 
+						{
+							"polys": 112,
+							"texid": 18
+						}, 
+						{
+							"polys": 360,
+							"texid": 19
+						}, 
+						{
+							"polys": 16,
+							"texid": 0
+						}
+					],
 					"name": "angel_swat_sniper_addons",
 					"polys": 1590,
 					"verts": 858

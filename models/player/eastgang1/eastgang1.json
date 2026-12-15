@@ -20,6 +20,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 135,
+							"texid": 0
+						}, 
+						{
+							"polys": 70,
+							"texid": 1
+						}, 
+						{
+							"polys": 172,
+							"texid": 2
+						}, 
+						{
+							"polys": 196,
+							"texid": 3
+						}, 
+						{
+							"polys": 10,
+							"texid": 4
+						}, 
+						{
+							"polys": 309,
+							"texid": 5
+						}
+					],
 					"name": "Militia leet",
 					"polys": 892,
 					"verts": 430

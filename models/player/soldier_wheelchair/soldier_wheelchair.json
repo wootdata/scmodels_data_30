@@ -10,6 +10,72 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 331,
+							"texid": 0
+						}, 
+						{
+							"polys": 262,
+							"texid": 1
+						}, 
+						{
+							"polys": 33,
+							"texid": 2
+						}, 
+						{
+							"polys": 210,
+							"texid": 3
+						}, 
+						{
+							"polys": 14,
+							"texid": 4
+						}, 
+						{
+							"polys": 6,
+							"texid": 5
+						}, 
+						{
+							"polys": 8,
+							"texid": 6
+						}, 
+						{
+							"polys": 678,
+							"texid": 7
+						}, 
+						{
+							"polys": 174,
+							"texid": 8
+						}, 
+						{
+							"polys": 31,
+							"texid": 9
+						}, 
+						{
+							"polys": 460,
+							"texid": 10
+						}, 
+						{
+							"polys": 236,
+							"texid": 11
+						}, 
+						{
+							"polys": 547,
+							"texid": 12
+						}, 
+						{
+							"polys": 22,
+							"texid": 13
+						}, 
+						{
+							"polys": 54,
+							"texid": 14
+						}, 
+						{
+							"polys": 154,
+							"texid": 15
+						}
+					],
 					"name": "Keller_grunt",
 					"polys": 3220,
 					"verts": 1805

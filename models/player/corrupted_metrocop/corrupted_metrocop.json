@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2206,
+							"texid": 0
+						}, 
+						{
+							"polys": 454,
+							"texid": 1
+						}
+					],
 					"name": "cop",
 					"polys": 2660,
 					"verts": 1388

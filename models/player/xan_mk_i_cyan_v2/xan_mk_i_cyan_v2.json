@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 72,
+							"texid": 0
+						}, 
+						{
+							"polys": 516,
+							"texid": 1
+						}
+					],
 					"name": "xan",
 					"polys": 588,
 					"verts": 319

@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 24,
+							"texid": 0
+						}, 
+						{
+							"polys": 1998,
+							"texid": 1
+						}, 
+						{
+							"polys": 170,
+							"texid": 2
+						}, 
+						{
+							"polys": 136,
+							"texid": 3
+						}
+					],
 					"name": "Shadow_nohands",
 					"polys": 2328,
 					"verts": 1234

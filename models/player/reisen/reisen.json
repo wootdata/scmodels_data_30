@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2476,
+							"texid": 0
+						}
+					],
 					"name": "reisen_hair_ref",
 					"polys": 2476,
 					"verts": 902
@@ -35,6 +41,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1022,
+							"texid": 1
+						}, 
+						{
+							"polys": 78,
+							"texid": 2
+						}, 
+						{
+							"polys": 800,
+							"texid": 3
+						}
+					],
 					"name": "reisen_head2_ref",
 					"polys": 1900,
 					"verts": 984
@@ -45,6 +65,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2963,
+							"texid": 3
+						}
+					],
 					"name": "reisen_body_ref",
 					"polys": 2963,
 					"verts": 1529
@@ -55,6 +81,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2373,
+							"texid": 3
+						}
+					],
 					"name": "reisen_legs_ref",
 					"polys": 2373,
 					"verts": 883

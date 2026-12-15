@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 624,
+							"texid": 0
+						}, 
+						{
+							"polys": 76,
+							"texid": 1
+						}, 
+						{
+							"polys": 1077,
+							"texid": 2
+						}, 
+						{
+							"polys": 380,
+							"texid": 3
+						}, 
+						{
+							"polys": 600,
+							"texid": 4
+						}
+					],
 					"name": "Mike-Michael-Jackson-1",
 					"polys": 2757,
 					"verts": 1721
@@ -35,6 +57,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 344,
+							"texid": 5
+						}, 
+						{
+							"polys": 132,
+							"texid": 6
+						}, 
+						{
+							"polys": 112,
+							"texid": 7
+						}, 
+						{
+							"polys": 460,
+							"texid": 8
+						}
+					],
 					"name": "Mike-Michael-Jackson-2",
 					"polys": 1048,
 					"verts": 650

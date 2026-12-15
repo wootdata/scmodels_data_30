@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 828,
+							"texid": 0
+						}, 
+						{
+							"polys": 324,
+							"texid": 1
+						}, 
+						{
+							"polys": 20,
+							"texid": 2
+						}
+					],
 					"name": "reference\\cssgsg9\\css_ct_gsg9_legs_reference",
 					"polys": 1172,
 					"verts": 597
@@ -35,6 +49,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1674,
+							"texid": 2
+						}, 
+						{
+							"polys": 243,
+							"texid": 1
+						}, 
+						{
+							"polys": 528,
+							"texid": 3
+						}
+					],
 					"name": "reference\\cssgsg9\\css_ct_gsg9_body_reference",
 					"polys": 2445,
 					"verts": 1263
@@ -45,6 +73,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 677,
+							"texid": 1
+						}, 
+						{
+							"polys": 115,
+							"texid": 2
+						}, 
+						{
+							"polys": 463,
+							"texid": 3
+						}
+					],
 					"name": "reference\\cssgsg9\\css_ct_gsg9_head_reference",
 					"polys": 1255,
 					"verts": 658

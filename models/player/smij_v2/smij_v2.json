@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1120,
+							"texid": 0
+						}
+					],
 					"name": "smij",
 					"polys": 1120,
 					"verts": 568

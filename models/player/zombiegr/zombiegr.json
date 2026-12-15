@@ -20,11 +20,23 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 827,
+							"texid": 0
+						}
+					],
 					"name": "zombie_barney_reference",
 					"polys": 827,
 					"verts": 429
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 827,
+							"texid": 0
+						}
+					],
 					"name": "zombie_barney_reference",
 					"polys": 827,
 					"verts": 429

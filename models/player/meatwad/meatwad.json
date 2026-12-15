@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 184,
+							"texid": 0
+						}, 
+						{
+							"polys": 132,
+							"texid": 1
+						}
+					],
 					"name": "meatwad",
 					"polys": 316,
 					"verts": 178

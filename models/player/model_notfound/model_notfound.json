@@ -25,11 +25,35 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 260,
+							"texid": 0
+						}, 
+						{
+							"polys": 10,
+							"texid": 1
+						}
+					],
 					"name": "helmet_low",
 					"polys": 270,
 					"verts": 145
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 568,
+							"texid": 0
+						}, 
+						{
+							"polys": 10,
+							"texid": 2
+						}, 
+						{
+							"polys": 27,
+							"texid": 3
+						}
+					],
 					"name": "helmet_high",
 					"polys": 605,
 					"verts": 314

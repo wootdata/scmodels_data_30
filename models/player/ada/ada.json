@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 106,
+							"texid": 0
+						}, 
+						{
+							"polys": 554,
+							"texid": 1
+						}, 
+						{
+							"polys": 676,
+							"texid": 2
+						}, 
+						{
+							"polys": 987,
+							"texid": 3
+						}, 
+						{
+							"polys": 164,
+							"texid": 4
+						}
+					],
 					"name": "holribtedreg",
 					"polys": 2487,
 					"verts": 1476
@@ -35,6 +57,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 842,
+							"texid": 5
+						}, 
+						{
+							"polys": 1241,
+							"texid": 6
+						}
+					],
 					"name": "munehair",
 					"polys": 2083,
 					"verts": 1417
@@ -45,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3537,
+							"texid": 7
+						}
+					],
 					"name": "face1",
 					"polys": 3537,
 					"verts": 1829

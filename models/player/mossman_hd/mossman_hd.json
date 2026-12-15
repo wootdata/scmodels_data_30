@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 242,
+							"texid": 0
+						}, 
+						{
+							"polys": 165,
+							"texid": 1
+						}, 
+						{
+							"polys": 13,
+							"texid": 2
+						}, 
+						{
+							"polys": 13,
+							"texid": 3
+						}, 
+						{
+							"polys": 129,
+							"texid": 4
+						}, 
+						{
+							"polys": 2583,
+							"texid": 5
+						}
+					],
 					"name": "mossman_head",
 					"polys": 3145,
 					"verts": 1632
@@ -35,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2006,
+							"texid": 0
+						}
+					],
 					"name": "mossman_chest",
 					"polys": 2006,
 					"verts": 1028
@@ -45,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1135,
+							"texid": 0
+						}
+					],
 					"name": "mossman_leg",
 					"polys": 1135,
 					"verts": 578

@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 382,
+							"texid": 0
+						}
+					],
 					"name": "player",
 					"polys": 382,
 					"verts": 202
@@ -30,6 +36,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 46,
+							"texid": 1
+						}, 
+						{
+							"polys": 286,
+							"texid": 2
+						}, 
+						{
+							"polys": 15,
+							"texid": 3
+						}, 
+						{
+							"polys": 386,
+							"texid": 4
+						}, 
+						{
+							"polys": 488,
+							"texid": 5
+						}, 
+						{
+							"polys": 70,
+							"texid": 6
+						}, 
+						{
+							"polys": 324,
+							"texid": 7
+						}, 
+						{
+							"polys": 279,
+							"texid": 8
+						}
+					],
 					"name": "HEV_male_torso_reference",
 					"polys": 1894,
 					"verts": 973
@@ -40,6 +80,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 800,
+							"texid": 1
+						}, 
+						{
+							"polys": 22,
+							"texid": 9
+						}, 
+						{
+							"polys": 652,
+							"texid": 2
+						}, 
+						{
+							"polys": 608,
+							"texid": 4
+						}, 
+						{
+							"polys": 50,
+							"texid": 8
+						}
+					],
 					"name": "HEV_male_legs_reference",
 					"polys": 2132,
 					"verts": 1085

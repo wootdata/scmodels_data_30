@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 627,
+							"texid": 0
+						}, 
+						{
+							"polys": 155,
+							"texid": 1
+						}
+					],
 					"name": "ETacSMD",
 					"polys": 782,
 					"verts": 409

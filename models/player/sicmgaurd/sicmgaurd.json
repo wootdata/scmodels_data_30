@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1161,
+							"texid": 0
+						}
+					],
 					"name": "SICMGaurd",
 					"polys": 1161,
 					"verts": 624

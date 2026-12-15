@@ -20,6 +20,56 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 188,
+							"texid": 0
+						}, 
+						{
+							"polys": 296,
+							"texid": 1
+						}, 
+						{
+							"polys": 205,
+							"texid": 2
+						}, 
+						{
+							"polys": 389,
+							"texid": 3
+						}, 
+						{
+							"polys": 38,
+							"texid": 4
+						}, 
+						{
+							"polys": 14,
+							"texid": 5
+						}, 
+						{
+							"polys": 960,
+							"texid": 6
+						}, 
+						{
+							"polys": 14,
+							"texid": 7
+						}, 
+						{
+							"polys": 24,
+							"texid": 8
+						}, 
+						{
+							"polys": 80,
+							"texid": 9
+						}, 
+						{
+							"polys": 11,
+							"texid": 10
+						}, 
+						{
+							"polys": 16,
+							"texid": 11
+						}
+					],
 					"name": "HD_TORSO",
 					"polys": 2235,
 					"verts": 1178
@@ -30,6 +80,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 472,
+							"texid": 0
+						}, 
+						{
+							"polys": 330,
+							"texid": 1
+						}, 
+						{
+							"polys": 381,
+							"texid": 2
+						}, 
+						{
+							"polys": 292,
+							"texid": 12
+						}, 
+						{
+							"polys": 157,
+							"texid": 3
+						}
+					],
 					"name": "HD_LEGS",
 					"polys": 1632,
 					"verts": 824

@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 695,
+							"texid": 0
+						}, 
+						{
+							"polys": 72,
+							"texid": 1
+						}, 
+						{
+							"polys": 27,
+							"texid": 2
+						}, 
+						{
+							"polys": 172,
+							"texid": 3
+						}, 
+						{
+							"polys": 240,
+							"texid": 4
+						}, 
+						{
+							"polys": 144,
+							"texid": 5
+						}
+					],
 					"name": "player3",
 					"polys": 1350,
 					"verts": 695
@@ -35,16 +61,32 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 80,
+							"texid": 6
+						}, 
+						{
+							"polys": 38,
+							"texid": 7
+						}, 
+						{
+							"polys": 12,
+							"texid": 8
+						}
+					],
 					"name": "player_nvg",
 					"polys": 130,
 					"verts": 88

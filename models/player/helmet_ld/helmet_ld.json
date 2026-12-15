@@ -20,6 +20,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 240,
+							"texid": 0
+						}, 
+						{
+							"polys": 120,
+							"texid": 1
+						}, 
+						{
+							"polys": 12,
+							"texid": 2
+						}, 
+						{
+							"polys": 42,
+							"texid": 3
+						}, 
+						{
+							"polys": 8,
+							"texid": 4
+						}, 
+						{
+							"polys": 54,
+							"texid": 5
+						}
+					],
 					"name": "helmet_body_ref",
 					"polys": 476,
 					"verts": 249
@@ -30,6 +56,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 31,
+							"texid": 0
+						}, 
+						{
+							"polys": 10,
+							"texid": 1
+						}, 
+						{
+							"polys": 18,
+							"texid": 6
+						}, 
+						{
+							"polys": 27,
+							"texid": 7
+						}, 
+						{
+							"polys": 8,
+							"texid": 8
+						}
+					],
 					"name": "helmet_head_ref",
 					"polys": 94,
 					"verts": 52

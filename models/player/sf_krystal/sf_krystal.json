@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2054,
+							"texid": 0
+						}
+					],
 					"name": "SF_Krystal",
 					"polys": 2054,
 					"verts": 1078

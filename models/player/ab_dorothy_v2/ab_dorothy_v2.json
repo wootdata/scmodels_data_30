@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3362,
+							"texid": 0
+						}
+					],
 					"name": "AB_Dorothy_buffclassa",
 					"polys": 3362,
 					"verts": 1987

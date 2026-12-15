@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 73,
+							"texid": 0
+						}, 
+						{
+							"polys": 372,
+							"texid": 1
+						}, 
+						{
+							"polys": 510,
+							"texid": 2
+						}, 
+						{
+							"polys": 752,
+							"texid": 3
+						}, 
+						{
+							"polys": 193,
+							"texid": 4
+						}, 
+						{
+							"polys": 168,
+							"texid": 5
+						}
+					],
 					"name": "zombie_barney",
 					"polys": 2068,
 					"verts": 1099

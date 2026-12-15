@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 330,
+							"texid": 0
+						}, 
+						{
+							"polys": 581,
+							"texid": 1
+						}, 
+						{
+							"polys": 710,
+							"texid": 2
+						}, 
+						{
+							"polys": 88,
+							"texid": 3
+						}
+					],
 					"name": "battleroyale",
 					"polys": 1709,
 					"verts": 894

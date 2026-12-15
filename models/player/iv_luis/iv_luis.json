@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 588,
+							"texid": 0
+						}
+					],
 					"name": "Luis_eyes",
 					"polys": 588,
 					"verts": 322
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2380,
+							"texid": 1
+						}
+					],
 					"name": "Luis_hands1",
 					"polys": 2380,
 					"verts": 1199
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2380,
+							"texid": 1
+						}
+					],
 					"name": "Luis_hands2",
 					"polys": 2380,
 					"verts": 1199
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2134,
+							"texid": 0
+						}
+					],
 					"name": "Luis_head01",
 					"polys": 2134,
 					"verts": 1126
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1266,
+							"texid": 0
+						}
+					],
 					"name": "Luis_head02",
 					"polys": 1266,
 					"verts": 698
@@ -75,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2144,
+							"texid": 0
+						}
+					],
 					"name": "Luis_head03",
 					"polys": 2144,
 					"verts": 1129
@@ -85,6 +121,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1322,
+							"texid": 0
+						}
+					],
 					"name": "Luis_head04",
 					"polys": 1322,
 					"verts": 727
@@ -95,6 +137,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1714,
+							"texid": 2
+						}
+					],
 					"name": "Luis_Pants",
 					"polys": 1714,
 					"verts": 859
@@ -105,6 +153,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 840,
+							"texid": 3
+						}
+					],
 					"name": "Luis_shoes",
 					"polys": 840,
 					"verts": 424
@@ -115,6 +169,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1711,
+							"texid": 4
+						}
+					],
 					"name": "Luis_torso1",
 					"polys": 1711,
 					"verts": 886
@@ -125,6 +185,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1881,
+							"texid": 4
+						}
+					],
 					"name": "Luis_torso2",
 					"polys": 1881,
 					"verts": 971

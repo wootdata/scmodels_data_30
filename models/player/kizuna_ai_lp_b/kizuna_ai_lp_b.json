@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 548,
+							"texid": 0
+						}
+					],
 					"name": "kizuna_ai_lp",
 					"polys": 548,
 					"verts": 255

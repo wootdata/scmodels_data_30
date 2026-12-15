@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 191,
+							"texid": 0
+						}, 
+						{
+							"polys": 325,
+							"texid": 1
+						}, 
+						{
+							"polys": 98,
+							"texid": 2
+						}
+					],
 					"name": "aziz",
 					"polys": 614,
 					"verts": 317
@@ -35,11 +49,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 160,
+							"texid": 3
+						}
+					],
 					"name": "nvg",
 					"polys": 160,
 					"verts": 110

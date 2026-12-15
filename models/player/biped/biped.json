@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 678,
+							"texid": 0
+						}
+					],
 					"name": "twit",
 					"polys": 678,
 					"verts": 403

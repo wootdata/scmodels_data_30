@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 779,
+							"texid": 0
+						}, 
+						{
+							"polys": 61,
+							"texid": 1
+						}
+					],
 					"name": "NVA",
 					"polys": 840,
 					"verts": 463

@@ -4,6 +4,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3836,
+							"texid": 0
+						}, 
+						{
+							"polys": 68,
+							"texid": 1
+						}
+					],
 					"name": "body",
 					"polys": 3904,
 					"verts": 1852
@@ -14,6 +24,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 504,
+							"texid": 2
+						}, 
+						{
+							"polys": 700,
+							"texid": 3
+						}
+					],
 					"name": "head",
 					"polys": 1204,
 					"verts": 732
@@ -24,6 +44,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 906,
+							"texid": 0
+						}
+					],
 					"name": "skt",
 					"polys": 906,
 					"verts": 278
@@ -34,6 +60,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 816,
+							"texid": 0
+						}
+					],
 					"name": "leg",
 					"polys": 816,
 					"verts": 430
@@ -44,6 +76,7 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "back",
 					"polys": 0,
 					"verts": 0
@@ -54,6 +87,100 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 22,
+							"texid": 4
+						}, 
+						{
+							"polys": 35,
+							"texid": 5
+						}, 
+						{
+							"polys": 54,
+							"texid": 6
+						}, 
+						{
+							"polys": 41,
+							"texid": 7
+						}, 
+						{
+							"polys": 22,
+							"texid": 8
+						}, 
+						{
+							"polys": 38,
+							"texid": 9
+						}, 
+						{
+							"polys": 22,
+							"texid": 10
+						}, 
+						{
+							"polys": 46,
+							"texid": 11
+						}, 
+						{
+							"polys": 73,
+							"texid": 12
+						}, 
+						{
+							"polys": 26,
+							"texid": 13
+						}, 
+						{
+							"polys": 13,
+							"texid": 14
+						}, 
+						{
+							"polys": 13,
+							"texid": 15
+						}, 
+						{
+							"polys": 16,
+							"texid": 16
+						}, 
+						{
+							"polys": 13,
+							"texid": 17
+						}, 
+						{
+							"polys": 12,
+							"texid": 18
+						}, 
+						{
+							"polys": 6,
+							"texid": 19
+						}, 
+						{
+							"polys": 68,
+							"texid": 20
+						}, 
+						{
+							"polys": 16,
+							"texid": 21
+						}, 
+						{
+							"polys": 6,
+							"texid": 22
+						}, 
+						{
+							"polys": 6,
+							"texid": 23
+						}, 
+						{
+							"polys": 2,
+							"texid": 24
+						}, 
+						{
+							"polys": 8,
+							"texid": 25
+						}, 
+						{
+							"polys": 2,
+							"texid": 26
+						}
+					],
 					"name": "gman_cell",
 					"polys": 560,
 					"verts": 15

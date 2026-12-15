@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3814,
+							"texid": 0
+						}
+					],
 					"name": "GreenHeart",
 					"polys": 3814,
 					"verts": 1994
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3551,
+							"texid": 1
+						}
+					],
 					"name": "GreenHeart1",
 					"polys": 3551,
 					"verts": 1804
@@ -40,6 +52,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2242,
+							"texid": 0
+						}
+					],
 					"name": "GreenHeart2",
 					"polys": 2242,
 					"verts": 1136
@@ -50,6 +68,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 642,
+							"texid": 0
+						}
+					],
 					"name": "GreenHeart3",
 					"polys": 642,
 					"verts": 358
@@ -60,6 +84,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 956,
+							"texid": 2
+						}, 
+						{
+							"polys": 28,
+							"texid": 0
+						}
+					],
 					"name": "GreenHeart4",
 					"polys": 984,
 					"verts": 514
@@ -70,6 +104,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 252,
+							"texid": 0
+						}
+					],
 					"name": "GreenHeart5",
 					"polys": 252,
 					"verts": 167

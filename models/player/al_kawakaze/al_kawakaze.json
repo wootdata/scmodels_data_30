@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3608,
+							"texid": 0
+						}
+					],
 					"name": "clothr1",
 					"polys": 3608,
 					"verts": 1844
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3608,
+							"texid": 0
+						}
+					],
 					"name": "clothl1",
 					"polys": 3608,
 					"verts": 1844
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2792,
+							"texid": 0
+						}
+					],
 					"name": "clothl2",
 					"polys": 2792,
 					"verts": 1464
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3360,
+							"texid": 0
+						}
+					],
 					"name": "clothr2",
 					"polys": 3360,
 					"verts": 1760
@@ -65,6 +89,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2844,
+							"texid": 0
+						}, 
+						{
+							"polys": 176,
+							"texid": 1
+						}
+					],
 					"name": "body",
 					"polys": 3020,
 					"verts": 1545
@@ -75,6 +109,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 936,
+							"texid": 2
+						}, 
+						{
+							"polys": 1428,
+							"texid": 0
+						}
+					],
 					"name": "face",
 					"polys": 2364,
 					"verts": 1349
@@ -85,6 +129,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3814,
+							"texid": 0
+						}
+					],
 					"name": "bootl",
 					"polys": 3814,
 					"verts": 1965
@@ -95,6 +145,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3814,
+							"texid": 0
+						}
+					],
 					"name": "bootr",
 					"polys": 3814,
 					"verts": 1964
@@ -105,6 +161,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2692,
+							"texid": 0
+						}
+					],
 					"name": "cloth1",
 					"polys": 2692,
 					"verts": 1532
@@ -115,6 +177,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2668,
+							"texid": 0
+						}
+					],
 					"name": "cloth3",
 					"polys": 2668,
 					"verts": 1544
@@ -125,6 +193,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3522,
+							"texid": 0
+						}
+					],
 					"name": "cloth4",
 					"polys": 3522,
 					"verts": 1790
@@ -135,6 +209,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3328,
+							"texid": 3
+						}
+					],
 					"name": "hair1",
 					"polys": 3328,
 					"verts": 1692
@@ -145,6 +225,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2538,
+							"texid": 3
+						}
+					],
 					"name": "hair2",
 					"polys": 2538,
 					"verts": 1303
@@ -155,6 +241,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 4028,
+							"texid": 3
+						}
+					],
 					"name": "hair3",
 					"polys": 4028,
 					"verts": 2042
@@ -165,6 +257,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3316,
+							"texid": 3
+						}
+					],
 					"name": "hair4",
 					"polys": 3316,
 					"verts": 1662
@@ -175,6 +273,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3904,
+							"texid": 3
+						}
+					],
 					"name": "hair5",
 					"polys": 3904,
 					"verts": 1977
@@ -185,6 +289,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2424,
+							"texid": 3
+						}
+					],
 					"name": "hair6",
 					"polys": 2424,
 					"verts": 1233
@@ -195,6 +305,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3018,
+							"texid": 0
+						}
+					],
 					"name": "limbs",
 					"polys": 3018,
 					"verts": 1547
@@ -205,6 +321,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2928,
+							"texid": 3
+						}
+					],
 					"name": "mimi",
 					"polys": 2928,
 					"verts": 1536
@@ -215,6 +337,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3376,
+							"texid": 0
+						}
+					],
 					"name": "skirttail",
 					"polys": 3376,
 					"verts": 1898

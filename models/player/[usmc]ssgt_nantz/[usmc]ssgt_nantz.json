@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 964,
+							"texid": 0
+						}, 
+						{
+							"polys": 608,
+							"texid": 1
+						}
+					],
 					"name": "USMC_Body_legs",
 					"polys": 1572,
 					"verts": 402
@@ -30,6 +40,52 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 950,
+							"texid": 2
+						}, 
+						{
+							"polys": 68,
+							"texid": 3
+						}, 
+						{
+							"polys": 68,
+							"texid": 4
+						}, 
+						{
+							"polys": 220,
+							"texid": 5
+						}, 
+						{
+							"polys": 360,
+							"texid": 6
+						}, 
+						{
+							"polys": 340,
+							"texid": 7
+						}, 
+						{
+							"polys": 126,
+							"texid": 8
+						}, 
+						{
+							"polys": 876,
+							"texid": 9
+						}, 
+						{
+							"polys": 852,
+							"texid": 10
+						}, 
+						{
+							"polys": 844,
+							"texid": 11
+						}, 
+						{
+							"polys": 122,
+							"texid": 12
+						}
+					],
 					"name": "USMC_Body_torsoG",
 					"polys": 4826,
 					"verts": 973
@@ -40,6 +96,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 992,
+							"texid": 13
+						}, 
+						{
+							"polys": 16,
+							"texid": 14
+						}, 
+						{
+							"polys": 60,
+							"texid": 15
+						}, 
+						{
+							"polys": 108,
+							"texid": 16
+						}, 
+						{
+							"polys": 882,
+							"texid": 17
+						}, 
+						{
+							"polys": 330,
+							"texid": 18
+						}, 
+						{
+							"polys": 18,
+							"texid": 19
+						}, 
+						{
+							"polys": 116,
+							"texid": 20
+						}
+					],
 					"name": "USMC_head7",
 					"polys": 2522,
 					"verts": 1334
@@ -50,6 +140,48 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1312,
+							"texid": 21
+						}, 
+						{
+							"polys": 78,
+							"texid": 22
+						}, 
+						{
+							"polys": 130,
+							"texid": 23
+						}, 
+						{
+							"polys": 10,
+							"texid": 24
+						}, 
+						{
+							"polys": 500,
+							"texid": 25
+						}, 
+						{
+							"polys": 240,
+							"texid": 26
+						}, 
+						{
+							"polys": 120,
+							"texid": 27
+						}, 
+						{
+							"polys": 164,
+							"texid": 28
+						}, 
+						{
+							"polys": 639,
+							"texid": 29
+						}, 
+						{
+							"polys": 52,
+							"texid": 30
+						}
+					],
 					"name": "USMC_PlateCarrier_Nantz",
 					"polys": 3245,
 					"verts": 1368

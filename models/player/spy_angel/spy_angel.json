@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 201,
+							"texid": 0
+						}, 
+						{
+							"polys": 2,
+							"texid": 1
+						}
+					],
 					"name": "Spy_legs",
 					"polys": 203,
 					"verts": 107
@@ -35,6 +45,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 436,
+							"texid": 0
+						}, 
+						{
+							"polys": 5,
+							"texid": 1
+						}
+					],
 					"name": "Spy_torso",
 					"polys": 441,
 					"verts": 232

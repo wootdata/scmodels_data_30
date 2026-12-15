@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 741,
+							"texid": 0
+						}, 
+						{
+							"polys": 194,
+							"texid": 1
+						}, 
+						{
+							"polys": 1084,
+							"texid": 2
+						}, 
+						{
+							"polys": 458,
+							"texid": 3
+						}
+					],
 					"name": "GOHAN",
 					"polys": 2477,
 					"verts": 1112

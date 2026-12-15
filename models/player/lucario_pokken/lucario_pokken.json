@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 364,
+							"texid": 0
+						}, 
+						{
+							"polys": 1106,
+							"texid": 1
+						}, 
+						{
+							"polys": 214,
+							"texid": 2
+						}, 
+						{
+							"polys": 26,
+							"texid": 3
+						}, 
+						{
+							"polys": 576,
+							"texid": 4
+						}
+					],
 					"name": "lucario_pokken_head",
 					"polys": 2286,
 					"verts": 1160
@@ -35,6 +57,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 532,
+							"texid": 0
+						}, 
+						{
+							"polys": 84,
+							"texid": 4
+						}
+					],
 					"name": "lucario_pokken_body",
 					"polys": 616,
 					"verts": 326
@@ -45,6 +77,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1368,
+							"texid": 0
+						}, 
+						{
+							"polys": 120,
+							"texid": 4
+						}
+					],
 					"name": "lucario_pokken_arms",
 					"polys": 1488,
 					"verts": 748
@@ -55,6 +97,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 942,
+							"texid": 0
+						}
+					],
 					"name": "lucario_pokken_butt",
 					"polys": 942,
 					"verts": 482
@@ -65,6 +113,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 312,
+							"texid": 5
+						}, 
+						{
+							"polys": 156,
+							"texid": 6
+						}, 
+						{
+							"polys": 156,
+							"texid": 7
+						}
+					],
 					"name": "lucario_pokken_eyes",
 					"polys": 624,
 					"verts": 328
@@ -75,6 +137,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 170,
+							"texid": 2
+						}
+					],
 					"name": "lucario_pokken_eyes_angry",
 					"polys": 170,
 					"verts": 122
@@ -85,6 +153,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 195,
+							"texid": 2
+						}
+					],
 					"name": "lucario_pokken_eyes_closed",
 					"polys": 195,
 					"verts": 121
@@ -95,6 +169,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 196,
+							"texid": 2
+						}
+					],
 					"name": "lucario_pokken_eyes_hurt",
 					"polys": 196,
 					"verts": 122
@@ -105,6 +185,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 183,
+							"texid": 2
+						}
+					],
 					"name": "lucario_pokken_eyes_wink",
 					"polys": 183,
 					"verts": 122
@@ -115,6 +201,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1324,
+							"texid": 0
+						}
+					],
 					"name": "lucario_pokken_legs",
 					"polys": 1324,
 					"verts": 676
@@ -125,6 +217,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 520,
+							"texid": 8
+						}
+					],
 					"name": "lucario_pokken_neck_fur",
 					"polys": 520,
 					"verts": 474
@@ -135,6 +233,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 256,
+							"texid": 4
+						}
+					],
 					"name": "lucario_pokken_shoulders",
 					"polys": 256,
 					"verts": 132
@@ -145,6 +249,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 204,
+							"texid": 9
+						}
+					],
 					"name": "lucario_pokken_spikes",
 					"polys": 204,
 					"verts": 123

@@ -4,6 +4,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 302,
+							"texid": 0
+						}, 
+						{
+							"polys": 18,
+							"texid": 1
+						}, 
+						{
+							"polys": 20,
+							"texid": 2
+						}
+					],
 					"name": "Chub_Template_Biped1",
 					"polys": 340,
 					"verts": 172

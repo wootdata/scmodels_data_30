@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 468,
+							"texid": 0
+						}, 
+						{
+							"polys": 512,
+							"texid": 1
+						}, 
+						{
+							"polys": 320,
+							"texid": 2
+						}, 
+						{
+							"polys": 416,
+							"texid": 3
+						}
+					],
 					"name": "heavy",
 					"polys": 1716,
 					"verts": 1122

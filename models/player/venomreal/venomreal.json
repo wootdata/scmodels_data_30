@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3826,
+							"texid": 0
+						}
+					],
 					"name": "VenomA",
 					"polys": 3826,
 					"verts": 1935
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3466,
+							"texid": 0
+						}
+					],
 					"name": "VenomB",
 					"polys": 3466,
 					"verts": 1968

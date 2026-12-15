@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 295,
+							"texid": 0
+						}, 
+						{
+							"polys": 502,
+							"texid": 1
+						}
+					],
 					"name": "Dr_Eastman_ref",
 					"polys": 797,
 					"verts": 426

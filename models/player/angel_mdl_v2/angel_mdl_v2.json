@@ -20,6 +20,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 182,
+							"texid": 0
+						}, 
+						{
+							"polys": 24,
+							"texid": 1
+						}, 
+						{
+							"polys": 54,
+							"texid": 2
+						}, 
+						{
+							"polys": 208,
+							"texid": 3
+						}, 
+						{
+							"polys": 800,
+							"texid": 4
+						}, 
+						{
+							"polys": 100,
+							"texid": 5
+						}, 
+						{
+							"polys": 52,
+							"texid": 6
+						}, 
+						{
+							"polys": 516,
+							"texid": 7
+						}, 
+						{
+							"polys": 610,
+							"texid": 8
+						}
+					],
 					"name": "hgrunt_body_ref",
 					"polys": 2546,
 					"verts": 1325
@@ -30,21 +68,101 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 20,
+							"texid": 9
+						}, 
+						{
+							"polys": 14,
+							"texid": 10
+						}, 
+						{
+							"polys": 12,
+							"texid": 11
+						}, 
+						{
+							"polys": 348,
+							"texid": 12
+						}, 
+						{
+							"polys": 36,
+							"texid": 13
+						}, 
+						{
+							"polys": 80,
+							"texid": 14
+						}, 
+						{
+							"polys": 166,
+							"texid": 15
+						}
+					],
 					"name": "hgrunt_head_mask_ref",
 					"polys": 676,
 					"verts": 407
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 44,
+							"texid": 16
+						}, 
+						{
+							"polys": 470,
+							"texid": 17
+						}
+					],
 					"name": "hgrunt_head_commander_ref",
 					"polys": 514,
 					"verts": 295
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 24,
+							"texid": 18
+						}, 
+						{
+							"polys": 260,
+							"texid": 12
+						}, 
+						{
+							"polys": 382,
+							"texid": 19
+						}, 
+						{
+							"polys": 128,
+							"texid": 20
+						}
+					],
 					"name": "hgrunt_head_shotgun_ref",
 					"polys": 794,
 					"verts": 452
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 116,
+							"texid": 14
+						}, 
+						{
+							"polys": 464,
+							"texid": 12
+						}, 
+						{
+							"polys": 14,
+							"texid": 10
+						}, 
+						{
+							"polys": 14,
+							"texid": 11
+						}, 
+						{
+							"polys": 156,
+							"texid": 21
+						}
+					],
 					"name": "hgrunt_head_grunt_ref",
 					"polys": 764,
 					"verts": 428

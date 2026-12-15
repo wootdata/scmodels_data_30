@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2044,
+							"texid": 0
+						}
+					],
 					"name": "body",
 					"polys": 2044,
 					"verts": 1119
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 62,
+							"texid": 1
+						}
+					],
 					"name": "brow",
 					"polys": 62,
 					"verts": 44
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 90,
+							"texid": 2
+						}
+					],
 					"name": "eye",
 					"polys": 90,
 					"verts": 94
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 718,
+							"texid": 3
+						}
+					],
 					"name": "face",
 					"polys": 718,
 					"verts": 426
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2664,
+							"texid": 4
+						}
+					],
 					"name": "hair",
 					"polys": 2664,
 					"verts": 1361
@@ -75,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 268,
+							"texid": 5
+						}
+					],
 					"name": "halo",
 					"polys": 268,
 					"verts": 176
@@ -85,6 +121,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 216,
+							"texid": 4
+						}
+					],
 					"name": "hat",
 					"polys": 216,
 					"verts": 120
@@ -95,6 +137,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 716,
+							"texid": 0
+						}
+					],
 					"name": "leg",
 					"polys": 716,
 					"verts": 375
@@ -105,6 +153,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 158,
+							"texid": 0
+						}
+					],
 					"name": "tail",
 					"polys": 158,
 					"verts": 82
